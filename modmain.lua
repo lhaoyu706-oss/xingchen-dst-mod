@@ -166,7 +166,10 @@ AddClassPostConstruct("widgets/statusdisplays", function(self)
     self.xingchen_energy_text:SetHAlign(ANCHOR_MIDDLE)
     UpdateXingchenEnergy()
 
-    owner:ListenForEvent("xingchen_energy_dirty", UpdateXingchenEnergy)
+    -- Attach the owner event to the widget entity, matching vanilla
+    -- StatusDisplays listener ownership so destroying/rebuilding the HUD
+    -- also releases this callback and its closure.
+    self.inst:ListenForEvent("xingchen_energy_dirty", UpdateXingchenEnergy, owner)
 end)
 
 STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
