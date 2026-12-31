@@ -1,0 +1,5343 @@
+{
+  "schema_version": 1,
+  "status": "provisional_review_required",
+  "canvas": [
+    356,
+    504
+  ],
+  "outfits": [
+    "starry_divine_armor",
+    "pink_sakura_princess",
+    "ice_blue_dream",
+    "star_maiden",
+    "star_nun",
+    "ocean_swimsuit"
+  ],
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "hit",
+    "death"
+  ],
+  "layer_count": 15,
+  "exports": [
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/face.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/arms.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "idle",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/idle/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/idle/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/face.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/arms.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "walk",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/walk/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/walk/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/face.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/arms.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "run",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/run/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/run/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/face.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/arms.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "attack",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/attack/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/attack/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/face.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/arms.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "hit",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/hit/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/hit/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/face.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/arms.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "starry_divine_armor",
+      "action": "death",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/starry_divine_armor/death/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/starry_divine_armor/death/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/face.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/arms.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "idle",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/idle/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/face.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/arms.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "walk",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/walk/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/face.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/arms.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "run",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/run/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/run/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/face.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/arms.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "attack",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/attack/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/face.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/arms.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "hit",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/hit/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/face.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/arms.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "pink_sakura_princess",
+      "action": "death",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/pink_sakura_princess/death/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/pink_sakura_princess/death/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/face.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "idle",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/idle/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/idle/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/face.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "walk",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/walk/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/walk/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/face.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "run",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/run/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/run/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/face.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "attack",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/attack/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/attack/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/face.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "hit",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/hit/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/hit/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/face.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ice_blue_dream",
+      "action": "death",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ice_blue_dream/death/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ice_blue_dream/death/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "idle",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/idle/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/idle/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "walk",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/walk/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/walk/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "run",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/run/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/run/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "attack",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/attack/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/attack/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "hit",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/hit/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/hit/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_maiden",
+      "action": "death",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_maiden/death/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_maiden/death/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "idle",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/idle/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/idle/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "walk",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/walk/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/walk/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "run",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/run/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/run/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "attack",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/attack/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/attack/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "hit",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/hit/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/hit/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "cape_or_back_drape",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/cape_or_back_drape.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/cape_or_back_drape.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "face",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/face.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        3
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        4,
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "skirt",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/skirt.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/skirt.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "arms",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/arms.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "star_nun",
+      "action": "death",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        14
+      ],
+      "svg": "exported/xingchen/outfits/layers/star_nun/death/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/star_nun/death/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/face.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "lower_garment",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/lower_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/lower_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "idle",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/idle/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/face.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "lower_garment",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/lower_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/lower_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "walk",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/walk/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/face.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "lower_garment",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/lower_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/lower_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "run",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/run/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/run/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/face.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "lower_garment",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/lower_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/lower_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "attack",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/attack/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/face.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "lower_garment",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/lower_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/lower_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "hit",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/hit/ribbons.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "hair_back",
+      "source_primitive_indices": [
+        0
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/hair_back.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/hair_back.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "face",
+      "source_primitive_indices": [
+        1
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/face.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/face.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "hair_front",
+      "source_primitive_indices": [
+        2
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/hair_front.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/hair_front.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "eyes",
+      "source_primitive_indices": [
+        3,
+        4
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/eyes.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/eyes.png",
+      "primitive_count": 2
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "torso_garment",
+      "source_primitive_indices": [
+        5
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/torso_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/torso_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "chest_trim",
+      "source_primitive_indices": [
+        6
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/chest_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/chest_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "torso_detail",
+      "source_primitive_indices": [
+        7
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/torso_detail.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/torso_detail.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "waist_trim",
+      "source_primitive_indices": [
+        8
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/waist_trim.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/waist_trim.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "lower_garment",
+      "source_primitive_indices": [
+        9
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/lower_garment.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/lower_garment.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "legwear",
+      "source_primitive_indices": [
+        10
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/legwear.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/legwear.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "arms",
+      "source_primitive_indices": [
+        11
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/arms.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/arms.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "headwear_and_veil",
+      "source_primitive_indices": [
+        12
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/headwear_and_veil.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/headwear_and_veil.png",
+      "primitive_count": 1
+    },
+    {
+      "outfit": "ocean_swimsuit",
+      "action": "death",
+      "layer": "ribbons",
+      "source_primitive_indices": [
+        13
+      ],
+      "svg": "exported/xingchen/outfits/layers/ocean_swimsuit/death/ribbons.svg",
+      "png": "exported/xingchen/outfits/layers/ocean_swimsuit/death/ribbons.png",
+      "primitive_count": 1
+    }
+  ]
+}
