@@ -5,6 +5,13 @@ local assets = {
 local function common_postinit(inst)
     inst.MiniMapEntity:SetIcon("wilson.png")
     inst:AddTag("xingchen")
+
+    -- Networked meter values are readable by client-side UI without replicating
+    -- the server-only custom component itself.
+    inst._xingchen_energy_net = net_float(inst.GUID, "xingchen_energy.current", "xingchen_energy_dirty")
+    inst._xingchen_energy_max_net = net_float(inst.GUID, "xingchen_energy.max", "xingchen_energy_dirty")
+    inst._xingchen_energy_net:set(50)
+    inst._xingchen_energy_max_net:set(100)
 end
 
 local function master_postinit(inst)
@@ -16,11 +23,22 @@ local function master_postinit(inst)
     inst.components.xingchen_energy:SetMax(TUNING.XINGCHEN_STAR_MAX or 100)
     inst.components.xingchen_energy:SetCurrent(TUNING.XINGCHEN_STAR_START or 50)
 
+    inst:ListenForEvent("onattackother", function(player, data)
+        if data ~= nil and data.target ~= nil and data.target:IsValid()
+            and player.components.xingchen_energy ~= nil then
+            player.components.xingchen_energy:DoDelta(2)
+        end
+    end)
+
     inst:DoPeriodicTask(10, function(player)
-        if not player:IsValid() or player.components.health:IsDead() then return end
+        if not player:IsValid() or player.components.health:IsDead() then
+            return
+        end
         local multiplier = TUNING.XINGCHEN_STAR_REGEN or 1
         local amount = TheWorld.state.isday and 1 or 2
-        if TheWorld.state.isfullmoon then amount = amount + 1 end
+        if TheWorld.state.isfullmoon then
+            amount = amount + 1
+        end
         player.components.xingchen_energy:DoDelta(amount * multiplier)
     end)
 end
