@@ -121,3 +121,8 @@ AddRecipe2("xingchen_star_staff", {
     product = "xingchen_star_staff",
     description = "以星辉凝成的守望者法杖。",
 }, { "MAGIC", "WEAPONS" })
+
+STRINGS.NAMES.XINGCHEN_STAR_STAFF = "星陨法杖"
+STRINGS.RECIPE_DESC.XINGCHEN_STAR_STAFF = "凝聚星辉，回应群星。"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_STAR_STAFF = "仿佛有星光在其中流动。"
+STRINGS.CHARACTERS.WILSON.DESCRIBE.XINGCHEN_STAR_STAFF = "这根法杖似乎蕴藏着奇异的力量。"
