@@ -2,29 +2,26 @@
 
 ## 当前状态
 
-仓库包含角色 Lua 原型、星辉组件、三个技能的服务器 RPC，以及 GitHub Actions 自动检查和打包流程。**专属角色动画仍未完成**，当前 prefab 暂时复用 Wilson 的动画 bank/build 作为开发占位，不代表星辰已经有专属外观。
+仓库包含角色 Lua 原型、星辉组件、三个技能的服务器 RPC，以及 GitHub Actions 自动检查和打包流程。角色拥有 8 个独立 SVG 图层、SCML 工程和六类基础动画时间轴（`idle_loop`、`walk_loop`、`run_loop`、`attack`、`hit`、`death`）。这些时间轴目前仍属初始动画原型，动作幅度、朝向覆盖和逐帧表现尚未达到发布验收标准。
 
-CI 在检测到 `.scml` 文件时，会调用 Docker 镜像 `dstmodders/klei-tools:latest` 中的 SCML 编译器；没有工程时会明确跳过编译。镜像文档列出了 SCML 工具路径 `/opt/klei-tools/mod_tools/scml`，其命令接受 SCML 文件路径和模组输出目录两个参数。
+当前 prefab 使用 Wilson 的标准玩家动画 bank，并加载 `xingchen` 专属 build。这样可保留玩家状态机依赖的完整标准动画名称；但自定义 build 的符号名称是否与 Wilson bank 的引用完全匹配，仍需在 DST 客户端实际加载验证。CI 的成功仅验证脚本、素材栅格化、SCML 编译和 ZIP 结构，不代表游戏内动画正确。
 
 ## 源工程目录约定
 
-将可编辑 Spriter 工程放在 `exported/xingchen/`，建议结构：
+将可编辑 Spriter 工程放在 `exported/xingchen/`。当前仓库采用以下分层结构：
 
 ```
 exported/xingchen/
   xingchen.scml
   symbols/
-    body.png
-    head.png
-    hair_back.png
-    hair_front.png
-    cloak.png
-    arm_near.png
-    arm_far.png
-    legs.png
-    shoes.png
-    staff.png
-    star_core.png
+    body.svg
+    face.svg
+    hair_back.svg
+    hair_front.svg
+    cape_back.svg
+    arm_near.svg
+    arm_far.svg
+    legs.svg
 ```
 
 SCML 内引用的文件路径必须相对于 SCML 工程正确；文件名大小写必须与 Git 仓库一致。不要只提交 SCML 而漏掉它引用的 PNG。
