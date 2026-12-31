@@ -107,7 +107,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add exported/xingchen/outfits/*.png images/outfits/xingchen_outfits.png images/outfits/xingchen_outfits.xml images/outfits/xingchen_outfits.tex
+          git add exported/xingchen/outfits/*.png exported/xingchen/outfits/frames images/outfits/xingchen_outfits.png images/outfits/xingchen_outfits.xml images/outfits/xingchen_outfits.tex
           if ! git diff --cached --quiet; then
             git commit -m "Publish generated six-outfit previews and Klei textures"
             git pull --rebase origin "$GITHUB_REF_NAME"
