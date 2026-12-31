@@ -33,6 +33,10 @@ jobs:
           luac5.1 -p scripts/prefabs/xingchen_celestial_robe.lua
           luac5.1 -p scripts/prefabs/xingchen_starlight_armor.lua
           luac5.1 -p scripts/prefabs/xingchen_outfits.lua
+      - name: Audit six-outfit SVG primitive structure
+        run: |
+          python3 scripts/audit_outfit_svg_layers.py
+          test -s exported/xingchen/outfits/source-primitive-inventory.json
       - name: Rasterize SVG animation frames
         shell: bash
         run: |
