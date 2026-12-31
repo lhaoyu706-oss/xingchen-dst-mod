@@ -21,7 +21,7 @@ jobs:
       - name: Package source
         run: |
           mkdir -p dist
-          zip -r dist/xingchen-dst-mod-source.zip modinfo.lua modmain.lua scripts README.md
+          zip -r dist/xingchen-dst-mod-source.zip modinfo.lua modmain.lua scripts README.md docs exported
       - uses: actions/upload-artifact@v4
         with:
           name: xingchen-dst-mod-source
