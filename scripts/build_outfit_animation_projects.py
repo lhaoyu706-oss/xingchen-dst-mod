@@ -16,6 +16,14 @@ OUTFITS = (
     "star_maiden", "star_nun", "ocean_swimsuit",
 )
 ACTIONS = ("idle", "walk", "run", "attack", "hit", "death")
+ANIMATION_NAMES = {
+    "idle": "idle_loop",
+    "walk": "walk_loop",
+    "run": "run_loop",
+    "attack": "attack",
+    "hit": "hit",
+    "death": "death",
+}
 NS = "http://www.w3.org/2001/XMLSchema-instance"
 
 
@@ -39,7 +47,7 @@ def make_project(outfit: str) -> None:
     for index, action in enumerate(ACTIONS):
         looping = "true" if action in ("idle", "walk", "run") else "false"
         animation = ET.SubElement(entity, "animation", {
-            "id": str(index), "name": action if action == "idle" else action,
+            "id": str(index), "name": ANIMATION_NAMES[action],
             "length": "1000", "interval": "100", "looping": looping,
         })
         mainline = ET.SubElement(animation, "mainline")
