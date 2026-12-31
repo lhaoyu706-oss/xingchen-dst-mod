@@ -1,5 +1,6 @@
 local assets = {
     Asset("ANIM", "anim/armor_wood.zip"),
+    Asset("ATLAS", "images/outfits/xingchen_outfits.xml"),
 }
 
 local function onequip(inst, owner)
@@ -52,6 +53,8 @@ local function fn()
 
     inst:AddComponent("inspectable")
     inst:AddComponent("inventoryitem")
+    inst.components.inventoryitem.imagename = "starry_divine_armor"
+    inst.components.inventoryitem.atlasname = "images/outfits/xingchen_outfits.xml"
 
     inst:AddComponent("armor")
     inst.components.armor:InitCondition(630, 0.8)
