@@ -10,6 +10,20 @@ TUNING.XINGCHEN_STAR_START = 50
 TUNING.XINGCHEN_STAR_REGEN = GetModConfigData("star_energy_regen") or 1
 
 
+-- Character-select portraits and save-slot portrait atlases.
+-- AddModCharacter resolves these prefab-named atlas paths in the front end.
+Assets = Assets or {}
+for _, asset in ipairs({
+    { "ATLAS", "images/selectscreen_portraits/xingchen.xml" },
+    { "IMAGE", "images/selectscreen_portraits/xingchen.tex" },
+    { "ATLAS", "images/selectscreen_portraits/xingchen_silho.xml" },
+    { "IMAGE", "images/selectscreen_portraits/xingchen_silho.tex" },
+    { "ATLAS", "images/saveslot_portraits/xingchen.xml" },
+    { "IMAGE", "images/saveslot_portraits/xingchen.tex" },
+}) do
+    table.insert(Assets, Asset(asset[1], asset[2]))
+end
+
 -- Front-end character avatar atlas.
 Assets = Assets or {}
 table.insert(Assets, Asset("ATLAS", "images/avatars/avatar_xingchen.xml"))
