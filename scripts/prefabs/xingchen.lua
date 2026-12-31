@@ -3,6 +3,8 @@ local assets = {
 }
 
 local function common_postinit(inst)
+    -- Keep Wilson's player animation bank/skeleton, but render Xingchen's own layered build.
+    inst.AnimState:SetBuild("xingchen")
     inst.MiniMapEntity:SetIcon("xingchen.png")
     inst:AddTag("xingchen")
 
