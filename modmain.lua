@@ -18,7 +18,7 @@ table.insert(Assets, Asset("ATLAS", "images/map_icons/xingchen.xml"))
 table.insert(Assets, Asset("IMAGE", "images/map_icons/xingchen.tex"))
 AddMinimapAtlas("images/map_icons/xingchen.xml")
 
-// Register the six first-version outfit concept images as inventory icons.
+-- Register the six first-version outfit concept images as inventory icons.
 for _, image in ipairs({
     "starry_divine_armor.tex",
     "pink_sakura_princess.tex",
