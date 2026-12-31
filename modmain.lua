@@ -45,13 +45,23 @@ local function RemoveGuard(inst)
     inst._xingchen_guard_task = nil
 end
 
+local function ClearGuard(inst)
+    -- Cancel the previous expiry when death or revival clears the shield.
+    -- Otherwise an old timer could remove a newly cast shield after revival.
+    if inst._xingchen_guard_task ~= nil then
+        inst._xingchen_guard_task:Cancel()
+        inst._xingchen_guard_task = nil
+    end
+    RemoveGuard(inst)
+end
+
 local function EnsureGuardCleanupListeners(player)
     if player._xingchen_guard_cleanup_listeners then
         return
     end
     player._xingchen_guard_cleanup_listeners = true
-    player:ListenForEvent("death", RemoveGuard)
-    player:ListenForEvent("respawnfromghost", RemoveGuard)
+    player:ListenForEvent("death", ClearGuard)
+    player:ListenForEvent("respawnfromghost", ClearGuard)
 end
 
 AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
