@@ -158,18 +158,34 @@ AddClassPostConstruct("widgets/statusdisplays", function(self)
             local maximum = math.floor(max_net:value() + 0.5)
             self.xingchen_energy_text:SetString("星辉 " .. current .. "/" .. maximum)
         end
+        local function CooldownText(netvar, key)
+            local value = netvar ~= nil and math.ceil(netvar:value()) or 0
+            return key .. (value > 0 and (tostring(value) .. "秒") or "就绪")
+        end
+        if self.xingchen_skill_text ~= nil then
+            self.xingchen_skill_text:SetString(
+                CooldownText(owner._xingchen_guard_cd_net, "Z ")
+                .. "  " .. CooldownText(owner._xingchen_starfall_cd_net, "X ")
+                .. "  " .. CooldownText(owner._xingchen_resonance_cd_net, "C ")
+            )
+        end
     end
 
     self.xingchen_energy_text = self:AddChild(Text(NUMBERFONT, 24))
     self.xingchen_energy_text:SetPosition(-105, -72, 0)
     self.xingchen_energy_text:SetColour(0.72, 0.58, 1, 1)
     self.xingchen_energy_text:SetHAlign(ANCHOR_MIDDLE)
+    self.xingchen_skill_text = self:AddChild(Text(NUMBERFONT, 18))
+    self.xingchen_skill_text:SetPosition(-105, -94, 0)
+    self.xingchen_skill_text:SetColour(0.88, 0.84, 1, 1)
+    self.xingchen_skill_text:SetHAlign(ANCHOR_MIDDLE)
     UpdateXingchenEnergy()
 
     -- Attach the owner event to the widget entity, matching vanilla
     -- StatusDisplays listener ownership so destroying/rebuilding the HUD
     -- also releases this callback and its closure.
     self.inst:ListenForEvent("xingchen_energy_dirty", UpdateXingchenEnergy, owner)
+    self.inst:ListenForEvent("xingchen_skill_dirty", UpdateXingchenEnergy, owner)
 end)
 
 STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
