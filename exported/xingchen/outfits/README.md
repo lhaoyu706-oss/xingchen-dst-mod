@@ -21,6 +21,12 @@ The six first-version outfit concepts each provide six separately exported, tran
 
 The GitHub Actions packaging workflow publishes the generated frame files and includes them in the downloadable mod archive.
 
+## Source-shape audit (2026-12-31)
+
+A structural audit of the six source SVGs confirmed that all six contain six pose groups, but their artwork is authored as ordered individual SVG primitives rather than named, reusable clothing-part groups. The first pose has 14 primitives in Pink Sakura Princess, Ice Blue Dream, Star Maiden, and Ocean Swimsuit; Starry Divine Armor and Star Nun have 15 because they include an additional cape/back-drape shape. The extra primitive shifts subsequent indices, so a single hard-coded primitive-index map would mislabel parts across outfits. The artwork also does not expose stable semantic IDs for garment, sleeve, skirt, stocking, veil, or hair pieces.
+
+This audit deliberately does not auto-split or publish guessed layers. The next safe step is to author explicit semantic groups and stable IDs in the source SVGs, preserving the six approved outfit silhouettes and pose alignment, then export those groups as independent transparent sprites. Only after those layers exist should the SCML timelines and prefab symbol overrides be wired to them.
+
 ## Important integration status
 
 These are six static action key poses per outfit, extracted from the first-version six-panel SVG design sheets. Each outfit now has a standalone SCML project and compiled Klei archive, but each action currently contains one authored pose rather than continuous frame-by-frame animation. The source poses are full-body compositions, so the archives are not yet safe to use as `swap_body` symbols: doing so could duplicate the character's head, arms, and legs. The current outfit equipment prefabs therefore still use the vanilla `armor_wood` body override. The existing `xingchen.scml` remains the shared base-character animation project.
