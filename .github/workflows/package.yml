@@ -60,6 +60,16 @@ jobs:
           fi
           echo "Compiled animation archives:"
           find anim -maxdepth 1 -type f -name '*.zip' -print
+          archive="$(find anim -maxdepth 1 -type f -name '*.zip' -print -quit)"
+          mkdir -p /tmp/xingchen-anim-check
+          unzip -oq "$archive" -d /tmp/xingchen-anim-check
+          if ! grep -Eq '<Symbol name="body">' /tmp/xingchen-anim-check/build.xml; then
+            echo "::error::Compiled build.xml does not expose the player body symbol."
+            echo "Available symbols:"
+            grep -oE '<Symbol name="[^"]+"' /tmp/xingchen-anim-check/build.xml || true
+            exit 1
+          fi
+          echo "Verified compiled player body symbol."
       - name: Package mod
         shell: bash
         run: |
