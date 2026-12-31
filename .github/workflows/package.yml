@@ -32,6 +32,12 @@ jobs:
             echo "Rasterized $svg -> $png"
           done < <(find exported -type f -name '*.svg' -print0)
 
+      - name: Build character minimap icon atlas
+        shell: bash
+        run: |
+          mkdir -p .tmp/xingchen_minimap
+          cp exported/xingchen/map_icon.png .tmp/xingchen_minimap/xingchen.png
+          python3 scripts/tex_atlas_tool.py pack .tmp/xingchen_minimap xingchen --output images/map_icons --single-mip --format argb --pure-python
       - name: Build character avatar atlas
         shell: bash
         run: |
