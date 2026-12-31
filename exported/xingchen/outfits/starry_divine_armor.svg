@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+ <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#ffe0d2"/><stop offset="1" stop-color="#c98583"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#a56bd0"/><stop offset="1" stop-color="#4c2d83"/></linearGradient>
+ <filter id="shine"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- starry_divine_armor: standalone 256px concept texture; opaque coverage maintained. -->
+<g id="outfit_01">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M78 91 Q48 101 45 137 Q44 169 77 173 Q101 177 128 157 Q155 177 179 173 Q212 169 211 137 Q208 101 178 91 Q151 80 128 98 Q105 80 78 91Z" fill="#251832" stroke="#a887e8" stroke-width="5"/>
+ <path d="M70 166 Q128 179 186 166 L180 188 Q128 197 76 188Z" fill="#2d1d3e" stroke="#a887e8" stroke-width="4"/>
+ <path d="M77 188 Q128 198 179 188 L169 211 Q128 221 87 211Z" fill="#171522" stroke="#a887e8" stroke-width="4"/>
+ <path d="M128 104 l10 14 -10 14 -10 -14Z" fill="#d9c2ff" filter="url(#shine)"/>
+ <path d="M92 211 L103 248 M164 211 L153 248" stroke="#191522" stroke-width="13"/>
+</g>
+</svg>
