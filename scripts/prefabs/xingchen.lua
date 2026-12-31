@@ -30,6 +30,23 @@ local function master_postinit(inst)
         end
     end)
 
+    -- Refresh the passive bonuses on the server so day/night and full-moon
+    -- transitions are reflected without client-side authority.
+    inst:DoPeriodicTask(5, function(player)
+        if not player:IsValid() or player.components.health:IsDead() then
+            return
+        end
+        local is_night = TheWorld.state.isnight or TheWorld.state.isdusk
+        if player.components.locomotor ~= nil then
+            player.components.locomotor:SetExternalSpeedMultiplier(
+                player, "xingchen_night", is_night and 1.10 or 1
+            )
+        end
+        if player.components.combat ~= nil then
+            player.components.combat.damagemultiplier = TheWorld.state.isfullmoon and 1.10 or 1
+        end
+    end)
+
     inst:DoPeriodicTask(10, function(player)
         if not player:IsValid() or player.components.health:IsDead() then
             return
