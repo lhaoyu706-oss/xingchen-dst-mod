@@ -1,6 +1,6 @@
 local MOD_NAME = modname
 
-PrefabFiles = { "xingchen", "xingchen_star_staff", "xingchen_celestial_robe", "xingchen_starlight_armor" }
+PrefabFiles = { "xingchen", "xingchen_star_staff", "xingchen_celestial_robe", "xingchen_starlight_armor", "xingchen_outfits" }
 
 TUNING.XINGCHEN_HEALTH = 200
 TUNING.XINGCHEN_HUNGER = 150
@@ -210,6 +210,45 @@ AddRecipe2("xingchen_starlight_armor", {
     Ingredient("purplegem", 1),
     Ingredient("silk", 4),
 }, TECH.MAGIC_TWO, { builder_tag = "xingchen" })
+
+
+-- Additional Xingchen outfit recipes (visuals are prototype placeholders until
+-- the dedicated outfit animation builds are authored and compiled).
+AddRecipe2("xingchen_pink_outfit", {
+    Ingredient("silk", 6), Ingredient("petals", 4), Ingredient("rope", 1),
+}, TECH.SCIENCE_TWO, { builder_tag = "xingchen" })
+
+AddRecipe2("xingchen_blue_outfit", {
+    Ingredient("silk", 6), Ingredient("ice", 4), Ingredient("rope", 1),
+}, TECH.SCIENCE_TWO, { builder_tag = "xingchen" })
+
+AddRecipe2("xingchen_maid_outfit", {
+    Ingredient("silk", 6), Ingredient("cutgrass", 4), Ingredient("rope", 1),
+}, TECH.SCIENCE_TWO, { builder_tag = "xingchen" })
+
+AddRecipe2("xingchen_nun_outfit", {
+    Ingredient("silk", 8), Ingredient("nightmarefuel", 2), Ingredient("rope", 2),
+}, TECH.MAGIC_TWO, { builder_tag = "xingchen" })
+
+AddRecipe2("xingchen_swim_outfit", {
+    Ingredient("silk", 5), Ingredient("tentaclespots", 2), Ingredient("rope", 1),
+}, TECH.SCIENCE_TWO, { builder_tag = "xingchen" })
+
+STRINGS.NAMES.XINGCHEN_PINK_OUTFIT = "粉樱星姬装"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_PINK_OUTFIT = "轻盈的粉色星花服饰。"
+STRINGS.RECIPE_DESC.XINGCHEN_PINK_OUTFIT = "以花瓣与丝线织成的清凉星姬装。"
+STRINGS.NAMES.XINGCHEN_BLUE_OUTFIT = "星海幻梦装"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_BLUE_OUTFIT = "仿佛带着海风与星光。"
+STRINGS.RECIPE_DESC.XINGCHEN_BLUE_OUTFIT = "冰蓝色的轻盈星海服饰。"
+STRINGS.NAMES.XINGCHEN_MAID_OUTFIT = "星辰女仆装"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_MAID_OUTFIT = "整洁又俏皮的星辰女仆服。"
+STRINGS.RECIPE_DESC.XINGCHEN_MAID_OUTFIT = "星辰专属的轻便女仆服。"
+STRINGS.NAMES.XINGCHEN_NUN_OUTFIT = "圣夜修女装"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_NUN_OUTFIT = "端庄的黑白长袍与星形饰物。"
+STRINGS.RECIPE_DESC.XINGCHEN_NUN_OUTFIT = "以星辉点缀的修女长袍。"
+STRINGS.NAMES.XINGCHEN_SWIM_OUTFIT = "星海泳装"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_SWIM_OUTFIT = "适合海边与夏日的星光泳装。"
+STRINGS.RECIPE_DESC.XINGCHEN_SWIM_OUTFIT = "轻便的夏日星海泳装。"
 
 STRINGS.NAMES.XINGCHEN_STARLIGHT_ARMOR = "星穹神铠"
 STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_STARLIGHT_ARMOR = "只有星界守望者才能驾驭其中的星辉。"
