@@ -45,8 +45,17 @@ local function master_postinit(inst)
                 player, "xingchen_night", is_night and 1.10 or 1
             )
         end
-        if player.components.combat ~= nil then
-            player.components.combat.damagemultiplier = TheWorld.state.isfullmoon and 1.10 or 1
+        if player.components.combat ~= nil
+            and player.components.combat.externaldamagemultipliers ~= nil then
+            if TheWorld.state.isfullmoon then
+                player.components.combat.externaldamagemultipliers:SetModifier(
+                    player, 1.10, "xingchen_fullmoon"
+                )
+            else
+                player.components.combat.externaldamagemultipliers:RemoveModifier(
+                    player, "xingchen_fullmoon"
+                )
+            end
         end
     end)
 
