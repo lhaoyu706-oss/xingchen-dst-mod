@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="512" viewBox="0 0 768 512">
+<defs>
+ <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#ffe0d2"/><stop offset="1" stop-color="#c98583"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#a56bd0"/><stop offset="1" stop-color="#4c2d83"/></linearGradient>
+ <filter id="shine"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- Transparent 3x2 atlas. Each 256x256 cell is a standalone outfit texture concept. -->
+<g id="outfit_01" transform="translate(0 0)">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M88 100 Q73 110 81 145 Q93 162 111 148 Q128 136 145 148 Q163 162 175 145 Q183 110 168 100 Q148 87 128 100 Q108 87 88 100Z" fill="#251832" stroke="#a887e8" stroke-width="5"/>
+ <path d="M82 146 Q128 163 174 146 L183 195 Q128 215 73 195Z" fill="#2d1d3e" stroke="#a887e8" stroke-width="4"/>
+ <path d="M76 194 L180 194 L168 223 L88 223Z" fill="#171522" stroke="#a887e8" stroke-width="4"/>
+ <path d="M128 104 l10 14 -10 14 -10 -14Z" fill="#d9c2ff" filter="url(#shine)"/>
+ <path d="M89 225 L100 248 M167 225 L156 248" stroke="#191522" stroke-width="13"/>
+</g>
+<g id="outfit_02" transform="translate(256 0)">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M88 100 Q73 110 81 145 Q93 162 111 148 Q128 136 145 148 Q163 162 175 145 Q183 110 168 100 Q148 87 128 100 Q108 87 88 100Z" fill="#f5b9d2" stroke="#e879ad" stroke-width="5"/>
+ <path d="M82 146 Q128 163 174 146 L183 195 Q128 215 73 195Z" fill="#fff0f7" stroke="#e879ad" stroke-width="4"/>
+ <path d="M76 194 L180 194 L168 223 L88 223Z" fill="#e98ab9" stroke="#fff0f7" stroke-width="4"/>
+ <path d="M128 104 l10 14 -10 14 -10 -14Z" fill="#fff4fa"/>
+ <path d="M89 225 L100 248 M167 225 L156 248" stroke="#fff6fb" stroke-width="13"/>
+ <path d="M128 87 q-22 -19 -8 -26 q8 -3 8 8 q0 -11 8 -8 q14 7 -8 26" fill="#e879ad"/>
+</g>
+<g id="outfit_03" transform="translate(512 0)">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M88 100 Q73 110 81 145 Q93 162 111 148 Q128 136 145 148 Q163 162 175 145 Q183 110 168 100 Q148 87 128 100 Q108 87 88 100Z" fill="#b6eafa" stroke="#55bad8" stroke-width="5"/>
+ <path d="M82 146 Q128 163 174 146 L183 195 Q128 215 73 195Z" fill="#eafaff" stroke="#55bad8" stroke-width="4"/>
+ <path d="M76 194 L180 194 L168 223 L88 223Z" fill="#57b9d7" stroke="#eafaff" stroke-width="4"/>
+ <path d="M128 104 l10 14 -10 14 -10 -14Z" fill="#eaffff" filter="url(#shine)"/>
+ <path d="M89 225 L100 248 M167 225 L156 248" stroke="#f1fcff" stroke-width="13"/>
+</g>
+<g id="outfit_04" transform="translate(0 256)">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M88 100 Q73 110 81 145 Q93 162 111 148 Q128 136 145 148 Q163 162 175 145 Q183 110 168 100 Q148 87 128 100 Q108 87 88 100Z" fill="#2b253b" stroke="#eee3f2" stroke-width="5"/>
+ <path d="M82 146 Q128 163 174 146 L183 195 Q128 215 73 195Z" fill="#f2eaf3" stroke="#bda8c9" stroke-width="4"/>
+ <path d="M76 194 L180 194 L168 223 L88 223Z" fill="#272238" stroke="#eee3f2" stroke-width="4"/>
+ <path d="M108 101 L128 123 L148 101" fill="none" stroke="#fff" stroke-width="6"/>
+ <path d="M89 225 L100 248 M167 225 L156 248" stroke="#292238" stroke-width="13"/>
+ <path d="M92 39 Q128 17 164 39 L156 49 L100 49Z" fill="#fff" stroke="#cbbbd6" stroke-width="3"/>
+</g>
+<g id="outfit_05" transform="translate(256 256)">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M88 100 Q73 110 81 145 Q93 162 111 148 Q128 136 145 148 Q163 162 175 145 Q183 110 168 100 Q148 87 128 100 Q108 87 88 100Z" fill="#393044" stroke="#eeeaf5" stroke-width="5"/>
+ <path d="M82 146 Q128 163 174 146 L183 195 Q128 215 73 195Z" fill="#fff" stroke="#c5bdd7" stroke-width="4"/>
+ <path d="M76 194 L180 194 L168 223 L88 223Z" fill="#4c3d62" stroke="#d7cbe8" stroke-width="4"/>
+ <path d="M128 98 V140 M113 119 H143" stroke="#d9c4f3" stroke-width="5"/>
+ <path d="M89 225 L100 248 M167 225 L156 248" stroke="#4c3d62" stroke-width="13"/>
+ <path d="M99 41 Q128 20 157 41 L151 49 L105 49Z" fill="#fff" stroke="#c5bdd7" stroke-width="3"/>
+</g>
+<g id="outfit_06" transform="translate(512 256)">
+ <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
+ <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
+ <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
+ <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
+ <path d="M88 100 Q73 110 81 145 Q93 162 111 148 Q128 136 145 148 Q163 162 175 145 Q183 110 168 100 Q148 87 128 100 Q108 87 88 100Z" fill="#e8fbff" stroke="#49b8d4" stroke-width="5"/>
+ <path d="M82 146 Q128 163 174 146 L183 195 Q128 215 73 195Z" fill="#167c9b" stroke="#a4ebf6" stroke-width="4"/>
+ <path d="M76 194 L180 194 L168 223 L88 223Z" fill="#167c9b" stroke="#70d8ec" stroke-width="4"/>
+ <path d="M128 104 l10 14 -10 14 -10 -14Z" fill="#eaffff" filter="url(#shine)"/>
+ <path d="M89 225 L100 248 M167 225 L156 248" stroke="#167c9b" stroke-width="13"/>
+</g>
+</svg>
