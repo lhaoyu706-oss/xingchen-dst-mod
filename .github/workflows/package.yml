@@ -1,6 +1,9 @@
 name: Validate, compile Klei animation, and package
 permissions:
   contents: write
+concurrency:
+  group: xingchen-dst-package-${{ github.ref }}
+  cancel-in-progress: true
 on:
   workflow_dispatch:
   push:
@@ -103,7 +106,8 @@ jobs:
           git add exported/xingchen/outfits/*.png images/outfits/xingchen_outfits.png images/outfits/xingchen_outfits.xml images/outfits/xingchen_outfits.tex
           if ! git diff --cached --quiet; then
             git commit -m "Publish generated six-outfit previews and Klei textures"
-            git push
+            git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
           else
             echo "Generated outfit assets are already up to date."
           fi
