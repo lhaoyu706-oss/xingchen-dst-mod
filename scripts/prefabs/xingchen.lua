@@ -25,4 +25,4 @@ local function master_postinit(inst)
     end)
 end
 
-return MakePlayerCharacter("xingchen", nil, assets, common_postinit, master_postinit)
+return MakePlayerCharacter("xingchen", "wilson", assets, common_postinit, master_postinit)
