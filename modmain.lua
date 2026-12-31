@@ -63,9 +63,8 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
         return
     end
 
-    local now = GetTime()
-    player._xingchen_skill_cooldowns = player._xingchen_skill_cooldowns or {}
-    if (player._xingchen_skill_cooldowns[skill] or 0) > now then
+    local cooldowns = player.components.xingchen_skill_cooldowns
+    if cooldowns == nil or not cooldowns:IsReady(skill) then
         return
     end
 
@@ -79,7 +78,7 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
         if player.components.health.externalabsorbmodifiers == nil or not energy:Spend(20) then
             return
         end
-        player._xingchen_skill_cooldowns.guard = now + cooldown
+        cooldowns:Start("guard", cooldown)
         if player._xingchen_guard_task ~= nil then
             player._xingchen_guard_task:Cancel()
         end
@@ -90,7 +89,7 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
         if not energy:Spend(30) then
             return
         end
-        player._xingchen_skill_cooldowns.starfall = now + cooldown
+        cooldowns:Start("starfall", cooldown)
         local x, y, z = player.Transform:GetWorldPosition()
         local targets = TheSim:FindEntities(x, y, z, 6, { "_combat" }, { "player", "companion", "wall", "INLIMBO" })
         for _, target in ipairs(targets) do
@@ -112,7 +111,7 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
         if player.components.sanity == nil or not energy:Spend(40) then
             return
         end
-        player._xingchen_skill_cooldowns.resonance = now + cooldown
+        cooldowns:Start("resonance", cooldown)
         player.components.health:DoDelta(50, false, "xingchen_resonance")
         player.components.sanity:DoDelta(40)
         energy:DoDelta(10)
