@@ -9,9 +9,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install Lua 5.1 and zip
+        timeout-minutes: 5
         run: |
+          echo 'Acquire::ForceIPv4 "true";' | sudo tee /etc/apt/apt.conf.d/99force-ipv4
+          echo 'Acquire::http::Timeout "20";' | sudo tee /etc/apt/apt.conf.d/99http-timeout
+          echo 'Acquire::https::Timeout "20";' | sudo tee /etc/apt/apt.conf.d/99https-timeout
           sudo apt-get update
-          sudo apt-get install -y lua5.1 zip imagemagick python3-pip
+          sudo apt-get install -y --no-install-recommends lua5.1 zip imagemagick python3-pip
           python3 -m pip install --break-system-packages 'Pillow>=10.0'
       - name: Check Lua syntax
         run: |
