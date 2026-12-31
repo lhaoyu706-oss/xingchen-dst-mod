@@ -1,6 +1,6 @@
 local MOD_NAME = modname
 
-PrefabFiles = { "xingchen" }
+PrefabFiles = { "xingchen", "xingchen_star_staff" }
 
 TUNING.XINGCHEN_HEALTH = 200
 TUNING.XINGCHEN_HUNGER = 150
@@ -111,3 +111,13 @@ STRINGS.CHARACTER_DESCRIPTIONS.xingchen = "*以星辉守护同伴\n*掌控星陨
 STRINGS.CHARACTER_QUOTES.xingchen = "\"群星皆有回应。\""
 STRINGS.CHARACTER_SURVIVABILITY.xingchen = "神秘"
 STRINGS.CHARACTER_ABOUTME.xingchen = "来自星界的守望者。"
+
+-- 星辰专属武器：星陨法杖
+AddRecipe2("xingchen_star_staff", {
+    Ingredient("goldnugget", 3),
+    Ingredient("nightmarefuel", 2),
+    Ingredient("moonrocknugget", 2),
+}, TECH.MAGIC_TWO, {
+    product = "xingchen_star_staff",
+    description = "以星辉凝成的守望者法杖。",
+}, { "MAGIC", "WEAPONS" })
