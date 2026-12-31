@@ -1,0 +1,30 @@
+name: Extract DST mod archive
+on:
+  push:
+    branches:
+      - chatgpt/extract-mod-source
+    paths:
+      - DST-mods-20261231-111419.zip
+      - .github/workflows/extract-mod.yml
+permissions:
+  contents: read
+  actions: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Extract archive
+        run: |
+          mkdir -p extracted
+          unzip -q DST-mods-20261231-111419.zip -d extracted
+          echo "Extracted files:"
+          find extracted -maxdepth 4 -type f | head -200
+      - name: Upload extracted source
+        uses: actions/upload-artifact@v4
+        with:
+          name: dst-mod-source
+          path: extracted/
+          if-no-files-found: error
+          retention-days: 3
