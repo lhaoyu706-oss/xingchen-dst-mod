@@ -1,14 +1,14 @@
-name: Validate and package DST mod
+name: Validate, compile Klei animation, and package
 on:
   workflow_dispatch:
   push:
     branches: [ main, master ]
 jobs:
-  package:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Lua 5.1
+      - name: Install Lua 5.1 and zip
         run: |
           sudo apt-get update
           sudo apt-get install -y lua5.1 zip
@@ -18,11 +18,33 @@ jobs:
           luac5.1 -p modmain.lua
           luac5.1 -p scripts/components/xingchen_energy.lua
           luac5.1 -p scripts/prefabs/xingchen.lua
-      - name: Package source
+      - name: Detect SCML source projects
+        id: scml
+        shell: bash
+        run: |
+          if find exported -type f -name '*.scml' -print -quit | grep -q .; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::No SCML animation source is present yet; Klei compilation is skipped."
+          fi
+      - name: Compile SCML with Klei-compatible compiler
+        if: steps.scml.outputs.found == 'true'
+        run: |
+          while IFS= read -r project; do
+            echo "Compiling $project"
+            docker run --rm \
+              -v "$GITHUB_WORKSPACE:/workspace" \
+              --entrypoint /opt/klei-tools/mod_tools/scml \
+              dstmodders/klei-tools:latest \
+              "/workspace/$project" "/workspace"
+          done < <(find exported -type f -name '*.scml' -print)
+      - name: Package mod source and compiled assets
         run: |
           mkdir -p dist
-          zip -r dist/xingchen-dst-mod-source.zip modinfo.lua modmain.lua scripts README.md docs exported
+          zip -r dist/xingchen-dst-mod.zip modinfo.lua modmain.lua scripts images anim exported docs README.md || \
+            zip -r dist/xingchen-dst-mod.zip modinfo.lua modmain.lua scripts exported docs README.md
       - uses: actions/upload-artifact@v4
         with:
-          name: xingchen-dst-mod-source
-          path: dist/xingchen-dst-mod-source.zip
+          name: xingchen-dst-mod
+          path: dist/xingchen-dst-mod.zip
