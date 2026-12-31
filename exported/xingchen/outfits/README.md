@@ -36,3 +36,6 @@ Next implementation work: separate outfit sprite layers (body garment, sleeves, 
 ## Primitive inspection atlas
 
 The build also creates `primitive-atlas.png`, a six-row contact sheet showing each first-pose SVG primitive in isolation with its source index and shape type. This is an inspection aid, not a semantic layer map: indices are local to each outfit and must not be treated as universal garment-part identifiers. The atlas is used to review source geometry before assigning stable IDs to garment, sleeve, skirt/cape, legwear, headwear, hair, and accessory layers. The generated `source-primitive-inventory.json` records the corresponding primitive attributes and action/pose context.
+## Semantic sprite-layer contract
+
+`design/animation/outfit-layer-contract.json` now defines stable layer IDs, back-to-front draw order, required exports, six action names, and the integration gate for all six outfits. This is an authoring contract only: the current SVG artwork is still composed of unnamed primitives, so no independent garment layers are claimed yet. The next art pass must assign every source shape to a semantic group while preserving each approved silhouette and pose alignment. Prefab `swap_body` overrides remain on the safe vanilla placeholder until the exported layers and symbol map pass the integration gate.
