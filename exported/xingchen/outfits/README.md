@@ -1,14 +1,26 @@
-# Six standalone outfit source textures
+# Xingchen six outfit action-pose exports
 
-Each SVG in this folder is a separate 256×256 editable outfit concept texture. The six files correspond to the six selectable themes in the design atlas:
+The six first-version outfit concepts each provide six separately exported, transparent PNG key poses and matching editable SVG crops.
 
-1. Starry Divine Armor — black/purple
-2. Pink Sakura Princess — pink/white
-3. Ice Blue Dream — ice blue
-4. Star Maiden — black/white
-5. Star Nun — black/white/purple
-6. Ocean Swimsuit — ocean blue
+| Outfit | Export folder | Key poses |
+|---|---|---|
+| Starry Divine Armor | `frames/starry_divine_armor/` | idle, walk, run, attack, hit, death |
+| Pink Sakura Princess | `frames/pink_sakura_princess/` | idle, walk, run, attack, hit, death |
+| Ice Blue Dream | `frames/ice_blue_dream/` | idle, walk, run, attack, hit, death |
+| Star Maiden | `frames/star_maiden/` | idle, walk, run, attack, hit, death |
+| Star Nun | `frames/star_nun/` | idle, walk, run, attack, hit, death |
+| Ocean Swimsuit | `frames/ocean_swimsuit/` | idle, walk, run, attack, hit, death |
 
-The current artwork intentionally uses a fuller adult character silhouette and shorter, lighter clothing while keeping opaque coverage. The repository workflow rasterizes these SVGs into PNG files and includes them in its ZIP artifact.
+## Build outputs
 
-Important: these are standalone concept/source textures, not yet compiled Klei .tex/.xml outfit atlases and not yet wired into the six equipment prefabs. In-game appearance integration and client testing remain outstanding.
+- 36 PNG key-pose exports (six outfits × six actions).
+- 36 SVG crops retained for editing.
+- Six idle-pose inventory icons packed into `images/outfits/xingchen_outfits.tex` and `.xml`.
+
+The GitHub Actions packaging workflow publishes the generated frame files and includes them in the downloadable mod archive.
+
+## Important integration status
+
+These are six static action key poses per outfit, extracted from the first-version six-panel SVG design sheets. They are **not** yet continuous frame-by-frame animations. The current outfit equipment prefabs still use the vanilla `armor_wood` body override; the six outfit body sprites have not yet been integrated as playable Klei character builds. The existing `xingchen.scml` remains the shared base-character animation project.
+
+Next implementation work: separate outfit sprite layers, create complete animation timelines and Klei builds, connect equip/unequip to the correct symbols, and test on a DST client and dedicated server. A successful CI compile is not a substitute for in-game visual and multiplayer testing.
