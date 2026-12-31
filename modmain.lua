@@ -1,6 +1,6 @@
 local MOD_NAME = modname
 
-PrefabFiles = { "xingchen" }
+PrefabFiles = { "xingchen", "xingchen_star_staff", "xingchen_celestial_robe" }
 
 TUNING.XINGCHEN_HEALTH = 200
 TUNING.XINGCHEN_HUNGER = 150
@@ -187,6 +187,29 @@ AddClassPostConstruct("widgets/statusdisplays", function(self)
     self.inst:ListenForEvent("xingchen_energy_dirty", UpdateXingchenEnergy, owner)
     self.inst:ListenForEvent("xingchen_skill_dirty", UpdateXingchenEnergy, owner)
 end)
+
+
+-- Xingchen equipment prototypes. Recipes use standard DST ingredients and
+-- science-tier crafting so the items are obtainable in a normal survival world.
+AddRecipe2("xingchen_star_staff", {
+    Ingredient("goldnugget", 2),
+    Ingredient("nightmarefuel", 2),
+    Ingredient("twigs", 4),
+}, TECH.SCIENCE_TWO)
+
+AddRecipe2("xingchen_celestial_robe", {
+    Ingredient("silk", 6),
+    Ingredient("rope", 2),
+    Ingredient("moonrocknugget", 2),
+}, TECH.SCIENCE_TWO)
+
+STRINGS.NAMES.XINGCHEN_STAR_STAFF = "星辉法杖"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_STAR_STAFF = "杖尖凝聚着星辰的微光。"
+STRINGS.RECIPE_DESC.XINGCHEN_STAR_STAFF = "将星辉凝成可挥舞的力量。"
+
+STRINGS.NAMES.XINGCHEN_CELESTIAL_ROBE = "星界长袍"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_CELESTIAL_ROBE = "仿佛披着一片宁静的夜空。"
+STRINGS.RECIPE_DESC.XINGCHEN_CELESTIAL_ROBE = "以星岩与丝线编织的守护衣袍。"
 
 STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
 STRINGS.CHARACTER_NAMES.xingchen = "星辰"
