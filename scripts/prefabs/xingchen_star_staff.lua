@@ -13,6 +13,16 @@ local function onunequip(inst, owner)
     owner.AnimState:Show("ARM_normal")
 end
 
+local function onattack(inst, attacker, target)
+    if attacker ~= nil and attacker:IsValid()
+        and attacker.prefab == "xingchen"
+        and attacker.components ~= nil
+        and attacker.components.xingchen_energy ~= nil
+        and target ~= nil and target:IsValid() then
+        attacker.components.xingchen_energy:DoDelta(1)
+    end
+end
+
 local function fn()
     local inst = CreateEntity()
     inst.entity:AddTransform()
@@ -34,6 +44,7 @@ local function fn()
 
     inst:AddComponent("weapon")
     inst.components.weapon:SetDamage(34)
+    inst.components.weapon:SetOnAttack(onattack)
     inst:AddComponent("finiteuses")
     inst.components.finiteuses:SetMaxUses(150)
     inst.components.finiteuses:SetUses(150)
