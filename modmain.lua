@@ -121,8 +121,7 @@ end
 -- Character-only Starglow readout. Values are replicated net floats so this
 -- display works for remote clients as well as the host.
 AddClassPostConstruct("widgets/statusdisplays", function(self)
-    -- statusdisplays receives its player through self.owner; it does not pass
-    -- the owner as a second constructor argument.
+    -- statusdisplays owns the player reference; avoid relying on constructor args.
     local owner = self.owner
     if owner == nil or owner.prefab ~= "xingchen" then
         return
