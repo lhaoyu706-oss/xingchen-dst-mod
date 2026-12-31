@@ -11,47 +11,82 @@ TUNING.XINGCHEN_STAR_REGEN = GetModConfigData("star_energy_regen") or 1
 
 AddModCharacter("xingchen", "FEMALE")
 
+local SKILL_COOLDOWNS = {
+    guard = 15,
+    starfall = 8,
+    resonance = 20,
+}
+
 local function IsValidPlayer(player)
-    return player ~= nil and player:IsValid() and player.components ~= nil
-        and player.components.health ~= nil and not player.components.health:IsDead()
+    return player ~= nil
+        and player:IsValid()
+        and player.components ~= nil
+        and player.components.health ~= nil
+        and not player.components.health:IsDead()
+end
+
+local function RemoveGuard(inst)
+    if inst.components ~= nil and inst.components.health ~= nil
+        and inst.components.health.externalabsorbmodifiers ~= nil then
+        inst.components.health.externalabsorbmodifiers:RemoveModifier(inst, "xingchen_guard")
+    end
+    inst._xingchen_guard_task = nil
 end
 
 AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
-    if not IsValidPlayer(player) or player.prefab ~= "xingchen" then return end
-    if skill ~= "guard" and skill ~= "starfall" and skill ~= "resonance" then return end
+    if not IsValidPlayer(player) or player.prefab ~= "xingchen" then
+        return
+    end
+    local cooldown = SKILL_COOLDOWNS[skill]
+    if cooldown == nil then
+        return
+    end
 
     local now = GetTime()
     player._xingchen_skill_cooldowns = player._xingchen_skill_cooldowns or {}
-    if (player._xingchen_skill_cooldowns[skill] or 0) > now then return end
+    if (player._xingchen_skill_cooldowns[skill] or 0) > now then
+        return
+    end
 
     local energy = player.components.xingchen_energy
-    if energy == nil then return end
+    if energy == nil then
+        return
+    end
 
     if skill == "guard" then
-        if not energy:Spend(20) then return end
-        player._xingchen_skill_cooldowns[skill] = now + 1
-        if player._xingchen_guard_task ~= nil then player._xingchen_guard_task:Cancel() end
+        if player.components.health.externalabsorbmodifiers == nil or not energy:Spend(20) then
+            return
+        end
+        player._xingchen_skill_cooldowns.guard = now + cooldown
+        if player._xingchen_guard_task ~= nil then
+            player._xingchen_guard_task:Cancel()
+        end
         player.components.health.externalabsorbmodifiers:SetModifier(player, 0.35, "xingchen_guard")
-        player._xingchen_guard_task = player:DoTaskInTime(8, function(inst)
-            if inst:IsValid() and inst.components.health ~= nil then
-                inst.components.health.externalabsorbmodifiers:RemoveModifier(inst, "xingchen_guard")
-            end
-            inst._xingchen_guard_task = nil
-        end)
+        player._xingchen_guard_task = player:DoTaskInTime(8, RemoveGuard)
+
     elseif skill == "starfall" then
-        if not energy:Spend(30) then return end
-        player._xingchen_skill_cooldowns[skill] = now + 2
+        if not energy:Spend(30) then
+            return
+        end
+        player._xingchen_skill_cooldowns.starfall = now + cooldown
         local x, y, z = player.Transform:GetWorldPosition()
-        local targets = TheSim:FindEntities(x, y, z, 6, {"_combat"}, {"player", "companion", "wall", "INLIMBO"})
+        local targets = TheSim:FindEntities(x, y, z, 6, { "_combat" }, { "player", "companion", "wall", "INLIMBO" })
         for _, target in ipairs(targets) do
-            if target:IsValid() and target ~= player and target.components.combat ~= nil
-                and target.components.health ~= nil and not target.components.health:IsDead() then
+            if target:IsValid() and target ~= player
+                and target.components ~= nil
+                and target.components.combat ~= nil
+                and target.components.health ~= nil
+                and not target.components.health:IsDead()
+                and target.components.combat:CanBeAttacked() then
                 target.components.combat:GetAttacked(player, 45)
             end
         end
+
     elseif skill == "resonance" then
-        if not energy:Spend(40) then return end
-        player._xingchen_skill_cooldowns[skill] = now + 2
+        if player.components.sanity == nil or not energy:Spend(40) then
+            return
+        end
+        player._xingchen_skill_cooldowns.resonance = now + cooldown
         player.components.health:DoDelta(50, false, "xingchen_resonance")
         player.components.sanity:DoDelta(40)
         energy:DoDelta(10)
