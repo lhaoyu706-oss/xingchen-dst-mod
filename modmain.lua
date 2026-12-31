@@ -1,4 +1,4 @@
-local MOD_NAME = "xingchen-dst-mod"
+local MOD_NAME = modname
 
 PrefabFiles = { "xingchen" }
 
