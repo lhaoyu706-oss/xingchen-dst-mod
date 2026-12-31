@@ -4,7 +4,7 @@
 
 仓库包含角色 Lua 原型、星辉组件、三个技能的服务器 RPC，以及 GitHub Actions 自动检查和打包流程。角色拥有 8 个独立 SVG 图层、SCML 工程和六类基础动画时间轴（`idle_loop`、`walk_loop`、`run_loop`、`attack`、`hit`、`death`）。这些时间轴目前仍属初始动画原型，动作幅度、朝向覆盖和逐帧表现尚未达到发布验收标准。
 
-当前 prefab 使用 Wilson 的标准玩家动画 bank，并加载 `xingchen` 专属 build。这样可保留玩家状态机依赖的完整标准动画名称；但自定义 build 的符号名称是否与 Wilson bank 的引用完全匹配，仍需在 DST 客户端实际加载验证。CI 的成功仅验证脚本、素材栅格化、SCML 编译和 ZIP 结构，不代表游戏内动画正确。
+当前 `scripts/prefabs/xingchen.lua` 的 `common_postinit` 明确执行 `inst.AnimState:SetBuild("wilson")`，因此角色实际使用 Wilson 原版 build 与标准玩家动画 bank；虽然 `anim/xingchen.zip` 被声明为资源，但并未通过 `SetBuild("xingchen")` 启用。这样可避免尚未完成符号映射的自制 build 导致人物缺失或装备错位。角色专属 build 的符号映射仍是未完成工作，不能把仓库中存在编译档案误认为游戏已经使用该 build。CI 的成功仅验证脚本、素材栅格化、SCML 编译和 ZIP 结构，不代表游戏内动画正确。
 
 ## 源工程目录约定
 
