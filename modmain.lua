@@ -120,7 +120,10 @@ end
 
 -- Character-only Starglow readout. Values are replicated net floats so this
 -- display works for remote clients as well as the host.
-AddClassPostConstruct("widgets/statusdisplays", function(self, owner)
+AddClassPostConstruct("widgets/statusdisplays", function(self)
+    -- statusdisplays receives its player through self.owner; it does not pass
+    -- the owner as a second constructor argument.
+    local owner = self.owner
     if owner == nil or owner.prefab ~= "xingchen" then
         return
     end
@@ -128,7 +131,7 @@ AddClassPostConstruct("widgets/statusdisplays", function(self, owner)
     local function UpdateXingchenEnergy()
         local current_net = owner._xingchen_energy_net
         local max_net = owner._xingchen_energy_max_net
-        if current_net ~= nil and max_net ~= nil then
+        if current_net ~= nil and max_net ~= nil and self.xingchen_energy_text ~= nil then
             local current = math.floor(current_net:value() + 0.5)
             local maximum = math.floor(max_net:value() + 0.5)
             self.xingchen_energy_text:SetString("星辉 " .. current .. "/" .. maximum)
@@ -141,11 +144,7 @@ AddClassPostConstruct("widgets/statusdisplays", function(self, owner)
     self.xingchen_energy_text:SetHAlign(ANCHOR_MIDDLE)
     UpdateXingchenEnergy()
 
-    self.inst:ListenForEvent(
-        "xingchen_energy_dirty",
-        UpdateXingchenEnergy,
-        owner
-    )
+    owner:ListenForEvent("xingchen_energy_dirty", UpdateXingchenEnergy)
 end)
 
 STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
