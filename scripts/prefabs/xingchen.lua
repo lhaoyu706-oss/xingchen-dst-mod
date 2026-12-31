@@ -15,8 +15,14 @@ local function common_postinit(inst)
     -- the server-only custom component itself.
     inst._xingchen_energy_net = net_float(inst.GUID, "xingchen_energy.current", "xingchen_energy_dirty")
     inst._xingchen_energy_max_net = net_float(inst.GUID, "xingchen_energy.max", "xingchen_energy_dirty")
+    inst._xingchen_guard_cd_net = net_float(inst.GUID, "xingchen_skill.guard", "xingchen_skill_dirty")
+    inst._xingchen_starfall_cd_net = net_float(inst.GUID, "xingchen_skill.starfall", "xingchen_skill_dirty")
+    inst._xingchen_resonance_cd_net = net_float(inst.GUID, "xingchen_skill.resonance", "xingchen_skill_dirty")
     inst._xingchen_energy_net:set(50)
     inst._xingchen_energy_max_net:set(100)
+    inst._xingchen_guard_cd_net:set(0)
+    inst._xingchen_starfall_cd_net:set(0)
+    inst._xingchen_resonance_cd_net:set(0)
 end
 
 local function UpdatePassiveBonuses(player)
@@ -71,6 +77,18 @@ local function master_postinit(inst)
     UpdatePassiveBonuses(inst)
     inst:ListenForEvent("respawnfromghost", UpdatePassiveBonuses)
     inst:DoPeriodicTask(5, UpdatePassiveBonuses)
+
+    -- Replicate cooldown time remaining for the client HUD. The authoritative
+    -- deadlines remain in the server component and are still saved normally.
+    inst:DoPeriodicTask(0.25, function(player)
+        if not player:IsValid() or player.components.xingchen_skill_cooldowns == nil then
+            return
+        end
+        local cooldowns = player.components.xingchen_skill_cooldowns
+        player._xingchen_guard_cd_net:set(cooldowns:GetRemaining("guard"))
+        player._xingchen_starfall_cd_net:set(cooldowns:GetRemaining("starfall"))
+        player._xingchen_resonance_cd_net:set(cooldowns:GetRemaining("resonance"))
+    end)
 
     inst:DoPeriodicTask(10, function(player)
         if not player:IsValid() or player.components.health:IsDead() then
