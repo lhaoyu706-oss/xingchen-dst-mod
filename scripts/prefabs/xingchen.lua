@@ -1,5 +1,8 @@
 local assets = {
     Asset("SCRIPT", "scripts/prefabs/player_common.lua"),
+    -- Register the compiled custom build so SetBuild("xingchen") can resolve its symbols.
+    -- The player continues to use the shared Wilson animation bank.
+    Asset("ANIM", "anim/xingchen.zip"),
 }
 
 local function common_postinit(inst)
