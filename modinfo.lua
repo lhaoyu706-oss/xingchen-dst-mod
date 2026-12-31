@@ -1,7 +1,7 @@
 name = "星辰：星界守望者"
-description = "神明主题角色原型：以星辉驱动护佑、星陨与星界共鸣。"
+description = "可游玩测试版：星辉护佑、星陨与星界共鸣；含六套服装物品原型。"
 author = "星辰模组项目"
-version = "1.1.0"
+version = "1.2.0"
 api_version = 10
 all_clients_require_mod = true
 client_only_mod = false
