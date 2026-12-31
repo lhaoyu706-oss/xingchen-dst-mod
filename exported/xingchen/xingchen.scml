@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <spriter_data scml_version="1.0" generator="ChatGPT" generator_version="1.0">
- <folder id="0" name="xingchen">
+ <folder id="0" name="body">
   <file id="0" name="frame_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
   <file id="1" name="frame_1.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
   <file id="2" name="frame_2.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
