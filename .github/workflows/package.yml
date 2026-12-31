@@ -51,6 +51,15 @@ jobs:
             echo "Rasterized $svg -> $png"
           done < <(find exported -type f -name '*.svg' -print0)
 
+      - name: Build character-select and save-slot portrait atlases
+        shell: bash
+        run: |
+          python3 scripts/build_character_portraits.py
+          for atlas in images/selectscreen_portraits/xingchen images/selectscreen_portraits/xingchen_silho images/saveslot_portraits/xingchen; do
+            test -s "$atlas.xml"
+            test -s "$atlas.tex"
+          done
+
       - name: Build six first-version outfit Klei texture assets
         shell: bash
         run: |
@@ -154,6 +163,9 @@ jobs:
           python3 scripts/validate_runtime_package.py
           test -s anim/xingchen.zip
           test -s images/avatars/avatar_xingchen.tex
+          test -s images/selectscreen_portraits/xingchen.tex
+          test -s images/selectscreen_portraits/xingchen_silho.tex
+          test -s images/saveslot_portraits/xingchen.tex
           test -s images/map_icons/xingchen.tex
           test -s images/outfits/xingchen_outfits.tex
       - name: Package installable mod folder
