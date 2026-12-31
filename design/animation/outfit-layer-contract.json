@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "status": "authoring_contract_only",
+  "note": "This contract defines stable semantic layer IDs and draw order. It does not claim that the current source SVGs have been split or that the layers are game-ready.",
+  "coordinate_space": "178x252",
+  "preserve_source_pose_alignment": true,
+  "outfits": [
+    {
+      "id": "starry_divine_armor",
+      "source": "design/animation/xingqiong-divine-armor.svg"
+    },
+    {
+      "id": "pink_sakura_princess",
+      "source": "design/animation/pink-sakura-princess.svg"
+    },
+    {
+      "id": "ice_blue_dream",
+      "source": "design/animation/blue-starsea-dream.svg"
+    },
+    {
+      "id": "star_maiden",
+      "source": "design/animation/star-maid.svg"
+    },
+    {
+      "id": "star_nun",
+      "source": "design/animation/holy-night-nun.svg"
+    },
+    {
+      "id": "ocean_swimsuit",
+      "source": "design/animation/starsea-swim.svg"
+    }
+  ],
+  "layer_order_back_to_front": [
+    {
+      "id": "hair_back",
+      "required": true,
+      "animated": true
+    },
+    {
+      "id": "cape_or_back_drape",
+      "required": false,
+      "animated": true
+    },
+    {
+      "id": "legs_and_legwear",
+      "required": true,
+      "animated": true
+    },
+    {
+      "id": "torso_garment",
+      "required": true,
+      "animated": true
+    },
+    {
+      "id": "sleeves_and_gloves",
+      "required": false,
+      "animated": true
+    },
+    {
+      "id": "arm_far",
+      "required": true,
+      "animated": true
+    },
+    {
+      "id": "headwear_and_veil",
+      "required": false,
+      "animated": true
+    },
+    {
+      "id": "face_and_hair_front",
+      "required": true,
+      "animated": true
+    },
+    {
+      "id": "accessories",
+      "required": false,
+      "animated": true
+    },
+    {
+      "id": "arm_near",
+      "required": true,
+      "animated": true
+    }
+  ],
+  "required_exports": [
+    "transparent_png_per_layer_per_frame",
+    "scml_entity_timeline",
+    "build_symbol_map"
+  ],
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "hit",
+    "death"
+  ],
+  "integration_gate": [
+    "Every source shape assigned an explicit semantic layer ID; no positional-index guessing.",
+    "All six actions preserve the source pose alignment and canvas dimensions.",
+    "Each exported layer has transparent pixels outside its artwork.",
+    "SCML symbol names match the character build symbol map.",
+    "Equip and unequip tests pass on client and dedicated server before enabling prefab overrides."
+  ]
+}
