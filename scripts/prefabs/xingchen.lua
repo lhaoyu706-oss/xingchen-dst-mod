@@ -30,6 +30,9 @@ local function master_postinit(inst)
     inst.components.xingchen_energy:SetMax(TUNING.XINGCHEN_STAR_MAX or 100)
     inst.components.xingchen_energy:SetCurrent(TUNING.XINGCHEN_STAR_START or 50)
 
+    -- Skill cooldown deadlines are saved with the character component data.
+    inst:AddComponent("xingchen_skill_cooldowns")
+
     -- 击杀目标时获得星辉，而不是每次命中都获得。
     inst:ListenForEvent("killed", function(player, data)
         if data ~= nil and data.victim ~= nil
