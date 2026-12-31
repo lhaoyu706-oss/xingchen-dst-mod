@@ -19,6 +19,32 @@ local function common_postinit(inst)
     inst._xingchen_energy_max_net:set(100)
 end
 
+local function UpdatePassiveBonuses(player)
+    if not player:IsValid() or player.components.health == nil or player.components.health:IsDead() then
+        return
+    end
+
+    local is_night = TheWorld.state.isnight or TheWorld.state.isdusk
+    if player.components.locomotor ~= nil then
+        player.components.locomotor:SetExternalSpeedMultiplier(
+            player, "xingchen_night", is_night and 1.10 or 1
+        )
+    end
+
+    if player.components.combat ~= nil
+        and player.components.combat.externaldamagemultipliers ~= nil then
+        if TheWorld.state.isfullmoon then
+            player.components.combat.externaldamagemultipliers:SetModifier(
+                player, 1.10, "xingchen_fullmoon"
+            )
+        else
+            player.components.combat.externaldamagemultipliers:RemoveModifier(
+                player, "xingchen_fullmoon"
+            )
+        end
+    end
+end
+
 local function master_postinit(inst)
     inst.components.health:SetMaxHealth(TUNING.XINGCHEN_HEALTH or 200)
     inst.components.hunger:SetMax(TUNING.XINGCHEN_HUNGER or 150)
@@ -41,31 +67,10 @@ local function master_postinit(inst)
         end
     end)
 
-    -- Refresh the passive bonuses on the server so day/night and full-moon
-    -- transitions are reflected without client-side authority.
-    inst:DoPeriodicTask(5, function(player)
-        if not player:IsValid() or player.components.health:IsDead() then
-            return
-        end
-        local is_night = TheWorld.state.isnight or TheWorld.state.isdusk
-        if player.components.locomotor ~= nil then
-            player.components.locomotor:SetExternalSpeedMultiplier(
-                player, "xingchen_night", is_night and 1.10 or 1
-            )
-        end
-        if player.components.combat ~= nil
-            and player.components.combat.externaldamagemultipliers ~= nil then
-            if TheWorld.state.isfullmoon then
-                player.components.combat.externaldamagemultipliers:SetModifier(
-                    player, 1.10, "xingchen_fullmoon"
-                )
-            else
-                player.components.combat.externaldamagemultipliers:RemoveModifier(
-                    player, "xingchen_fullmoon"
-                )
-            end
-        end
-    end)
+    -- Refresh passive bonuses periodically and immediately after revival.
+    UpdatePassiveBonuses(inst)
+    inst:ListenForEvent("respawnfromghost", UpdatePassiveBonuses)
+    inst:DoPeriodicTask(5, UpdatePassiveBonuses)
 
     inst:DoPeriodicTask(10, function(player)
         if not player:IsValid() or player.components.health:IsDead() then
