@@ -11,13 +11,21 @@ jobs:
       - name: Install Lua 5.1 and zip
         run: |
           sudo apt-get update
-          sudo apt-get install -y lua5.1 zip
+          sudo apt-get install -y lua5.1 zip imagemagick
       - name: Check Lua syntax
         run: |
           luac5.1 -p modinfo.lua
           luac5.1 -p modmain.lua
           luac5.1 -p scripts/components/xingchen_energy.lua
           luac5.1 -p scripts/prefabs/xingchen.lua
+      - name: Rasterize SVG animation frames
+        shell: bash
+        run: |
+          while IFS= read -r -d '' svg; do
+            png="${svg%.svg}.png"
+            convert "$svg" "$png"
+            echo "Rasterized $svg -> $png"
+          done < <(find exported -type f -name '*.svg' -print0)
       - name: Detect SCML source projects
         id: scml
         shell: bash
