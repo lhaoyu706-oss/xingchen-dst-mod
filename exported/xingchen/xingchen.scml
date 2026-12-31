@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="ChatGPT" generator_version="1.0">
+ <folder id="0" name="xingchen">
+  <file id="0" name="frame_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="1" name="frame_1.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="2" name="frame_2.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="3" name="frame_3.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+ </folder>
+ <entity id="0" name="xingchen">
+  <animation id="0" name="idle" length="800" interval="100" looping="true">
+   <mainline>
+    <key id="0" time="0"><object_ref id="0" timeline="0" key="0" z_index="0"/></key>
+    <key id="1" time="200"><object_ref id="0" timeline="0" key="1" z_index="0"/></key>
+    <key id="2" time="400"><object_ref id="0" timeline="0" key="2" z_index="0"/></key>
+    <key id="3" time="600"><object_ref id="0" timeline="0" key="3" z_index="0"/></key>
+   </mainline>
+   <timeline id="0" name="body" object_type="sprite">
+    <key id="0" time="0"><object folder="0" file="0" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+    <key id="1" time="200"><object folder="0" file="1" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+    <key id="2" time="400"><object folder="0" file="2" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+    <key id="3" time="600"><object folder="0" file="3" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+   </timeline>
+  </animation>
+ </entity>
+</spriter_data>
