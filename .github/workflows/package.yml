@@ -50,6 +50,17 @@ jobs:
           test -s images/outfits/xingchen_outfits.xml
           echo "Built six outfit sprites into a Klei ARGB TEX/XML atlas."
 
+      - name: Verify all 36 outfit action-pose PNG exports
+        shell: bash
+        run: |
+          count="$(find exported/xingchen/outfits/frames -type f -name '*.png' | wc -l)"
+          test "$count" -eq 36
+          for outfit in starry_divine_armor pink_sakura_princess ice_blue_dream star_maiden star_nun ocean_swimsuit; do
+            for action in idle walk run attack hit death; do
+              test -s "exported/xingchen/outfits/frames/$outfit/$action.png"
+            done
+          done
+          echo "Verified $count transparent outfit action-pose PNG exports."
       - name: Build character minimap icon atlas
         shell: bash
         run: |
