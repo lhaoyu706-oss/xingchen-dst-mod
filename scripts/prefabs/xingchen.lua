@@ -18,15 +18,18 @@ local function master_postinit(inst)
     inst.components.health:SetMaxHealth(TUNING.XINGCHEN_HEALTH or 200)
     inst.components.hunger:SetMax(TUNING.XINGCHEN_HUNGER or 150)
     inst.components.sanity:SetMax(TUNING.XINGCHEN_SANITY or 200)
+    -- 星辰不受夜间黑暗带来的常规理智持续流失。
+    inst.components.sanity.night_drain_mult = 0
 
     inst:AddComponent("xingchen_energy")
     inst.components.xingchen_energy:SetMax(TUNING.XINGCHEN_STAR_MAX or 100)
     inst.components.xingchen_energy:SetCurrent(TUNING.XINGCHEN_STAR_START or 50)
 
-    inst:ListenForEvent("onattackother", function(player, data)
-        if data ~= nil and data.target ~= nil and data.target:IsValid()
+    -- 击杀目标时获得星辉，而不是每次命中都获得。
+    inst:ListenForEvent("killed", function(player, data)
+        if data ~= nil and data.victim ~= nil
             and player.components.xingchen_energy ~= nil then
-            player.components.xingchen_energy:DoDelta(2)
+            player.components.xingchen_energy:DoDelta(8)
         end
     end)
 
