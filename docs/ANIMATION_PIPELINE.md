@@ -2,28 +2,56 @@
 
 ## 当前状态
 
-当前仓库已经有角色 Lua 原型、星辉组件、三个技能的服务器 RPC，以及 Lua 语法检查/源码 ZIP 打包流程。**尚未有可供游戏加载的星辰专属 exported 动画工程或编译后的 anim 二进制资源**，因此当前版本不能称为完整角色模组。
+仓库包含角色 Lua 原型、星辉组件、三个技能的服务器 RPC，以及 GitHub Actions 自动检查和打包流程。**专属角色动画仍未完成**，当前 prefab 暂时复用 Wilson 的动画 bank/build 作为开发占位，不代表星辰已经有专属外观。
 
-## DST 动画资源的组成
+CI 在检测到 `.scml` 文件时，会调用 Docker 镜像 `dstmodders/klei-tools:latest` 中的 SCML 编译器；没有工程时会明确跳过编译。镜像文档列出了 SCML 工具路径 `/opt/klei-tools/mod_tools/scml`，其命令接受 SCML 文件路径和模组输出目录两个参数。
 
-DST 角色动画通常由动画数据、build 数据和图集纹理组成。模组作者常用 Spriter/SCML 工程作为可编辑源文件，再通过 Klei Mod Tools 的 autocompiler 或兼容工具编译。Klei 官方 Mod Tools 包含自动编译器；社区工具链也提供 SCML、TEX、BIN 转换和预览工具。
+## 源工程目录约定
 
-## 推荐编译路径
+将可编辑 Spriter 工程放在 `exported/xingchen/`，建议结构：
 
-1. 准备角色各方向的分层 PNG 符号素材。
-2. 建立 Spriter SCML 工程，定义 idle、walk、run、攻击、受击、死亡等动画及方向。
-3. 将源工程放在模组 exported/ 目录。
-4. 在安装了 Don't Starve Mod Tools 的环境中运行 Klei autocompiler；或使用兼容的 Klei animation compiler。
-5. 检查编译输出是否生成 anim/ 下的角色动画 ZIP，并检查其中是否有 anim.bin、build.bin、atlas-0.tex。
-6. 在 DST 单机和联机环境中验证角色选择界面、移动、战斗、受击、死亡和复活动画。
+```
+exported/xingchen/
+  xingchen.scml
+  symbols/
+    body.png
+    head.png
+    hair_back.png
+    hair_front.png
+    cloak.png
+    arm_near.png
+    arm_far.png
+    legs.png
+    shoes.png
+    staff.png
+    star_core.png
+```
 
-## 可参考的工具资料
+SCML 内引用的文件路径必须相对于 SCML 工程正确；文件名大小写必须与 Git 仓库一致。不要只提交 SCML 而漏掉它引用的 PNG。
 
-- Klei 官方模组说明：https://support.klei.com/hc/en-us/articles/360029555992-Modding-Don-t-Starve-and-Don-t-Starve-Together
-- Klei Tools 跨平台编译器源码：https://github.com/dstmodders/klei-tools
-- DST Modding Tools and Utilities：https://github.com/ZzzzzzzSkyward/DSTmodutils
-- 2025 年发布的 DST 动画与贴图工具说明：https://kleiforums.com/forums/topic/167735-new-dst-animation-and-texture-tool/
+## 美术规格建议
 
-## 重要限制
+- 角色方向：至少正面、背面、侧面；最终需按 DST 角色动画约定补齐方向/朝向。
+- 关键帧动画：idle、walk、run、攻击、受击、死亡；之后再补施法、胜利等专属动作。
+- 图层从后到前：后发、披风后片、身体/腿、手臂、头脸、前发、法杖与星辉特效。
+- 所有部件使用透明背景 PNG，统一画布/像素密度，锚点放在关节旋转中心；不要把整个人物合成一张静态图再假装是分层工程。
+- 角色比例、线条粗细、光照方向和调色板应在所有动作中保持一致。
 
-GitHub Actions 当前仅运行 Lua 5.1 语法检查并打包源码。它**没有**运行 Klei 动画编译器，也没有产出可用的角色 anim.zip。在有合法的 SCML 工程和完整分层素材之前，不能通过编译器凭空得到角色动画。编译完成后还必须在真实 DST 客户端检查资源是否能正常加载。
+## 编译步骤
+
+1. 在 Spriter 中建立并保存 SCML 工程及其引用的符号 PNG。
+2. 将工程完整提交到 `exported/xingchen/`。
+3. 推送到 GitHub；Actions 会先检查 Lua，再检测 SCML 并尝试编译。
+4. 检查 Actions 日志和 ZIP artifact；确认 `anim/` 中存在编译结果，并检查是否包含 `anim.bin`、`build.bin`、`atlas-0.tex` 等运行时资源。
+5. 在 DST 单机和联机环境中验证角色选择界面、移动、战斗、受击、死亡和复活动画。
+
+## 工具资料
+
+- [Klei 官方模组说明](https://support.klei.com/hc/en-us/articles/360029555992-Modding-Don-t-Starve-and-Don-t-Starve-Together)
+- [dstmodders/klei-tools](https://github.com/dstmodders/klei-tools)：Linux/macOS 兼容编译器。
+- [Docker 镜像及实际调用方式](https://hub.docker.com/r/dstmodders/klei-tools)：提供 `latest` 镜像和 SCML 工具路径。
+- [Spriter SCML 格式参考](https://www.brashmonkey.com/ScmlDocs/ScmlReference.html)
+
+## 限制与验收
+
+GitHub Actions 的成功只代表当前流水线执行成功。若没有 SCML 工程，动画编译会跳过；即使编译命令退出成功，也必须检查生成文件并在真实 DST 客户端加载测试。当前仓库尚未包含星辰完整分层素材或已验证的专属动画包，因此不能称为可发布的完整角色模组。
