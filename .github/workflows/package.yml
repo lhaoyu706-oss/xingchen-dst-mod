@@ -41,6 +41,11 @@ jobs:
         run: |
           python3 scripts/build_outfit_primitive_atlas.py
           test -s exported/xingchen/outfits/primitive-atlas.png
+      - name: Export six-outfit semantic sprite layers
+        run: |
+          python3 scripts/export_outfit_semantic_layers.py
+          test -s exported/xingchen/outfits/layers/layer-export-manifest.json
+          test "$(find exported/xingchen/outfits/layers -type f -name '*.png' | wc -l)" -gt 200
       - name: Rasterize SVG animation frames
         shell: bash
         run: |
@@ -140,7 +145,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add exported/xingchen/outfits/*.png exported/xingchen/outfits/source-primitive-inventory.json exported/xingchen/outfits/frames images/outfits/xingchen_outfits.png images/outfits/xingchen_outfits.xml images/outfits/xingchen_outfits.tex
+          git add exported/xingchen/outfits/*.png exported/xingchen/outfits/source-primitive-inventory.json exported/xingchen/outfits/frames exported/xingchen/outfits/layers images/outfits/xingchen_outfits.png images/outfits/xingchen_outfits.xml images/outfits/xingchen_outfits.tex
           if ! git diff --cached --quiet; then
             git commit -m "Publish generated six-outfit previews and Klei textures"
             git pull --rebase origin "$GITHUB_REF_NAME"
