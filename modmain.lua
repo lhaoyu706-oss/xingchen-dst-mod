@@ -18,11 +18,18 @@ end
 
 AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
     if not IsValidPlayer(player) or player.prefab ~= "xingchen" then return end
+    if skill ~= "guard" and skill ~= "starfall" and skill ~= "resonance" then return end
+
+    local now = GetTime()
+    player._xingchen_skill_cooldowns = player._xingchen_skill_cooldowns or {}
+    if (player._xingchen_skill_cooldowns[skill] or 0) > now then return end
+
     local energy = player.components.xingchen_energy
     if energy == nil then return end
 
     if skill == "guard" then
         if not energy:Spend(20) then return end
+        player._xingchen_skill_cooldowns[skill] = now + 1
         if player._xingchen_guard_task ~= nil then player._xingchen_guard_task:Cancel() end
         player.components.health.externalabsorbmodifiers:SetModifier(player, 0.35, "xingchen_guard")
         player._xingchen_guard_task = player:DoTaskInTime(8, function(inst)
@@ -33,6 +40,7 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
         end)
     elseif skill == "starfall" then
         if not energy:Spend(30) then return end
+        player._xingchen_skill_cooldowns[skill] = now + 2
         local x, y, z = player.Transform:GetWorldPosition()
         local targets = TheSim:FindEntities(x, y, z, 6, {"_combat"}, {"player", "companion", "wall", "INLIMBO"})
         for _, target in ipairs(targets) do
@@ -41,25 +49,12 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
                 target.components.combat:GetAttacked(player, 45)
             end
         end
-        local fx = SpawnPrefab("lightning")
-        if fx ~= nil then fx.Transform:SetPosition(x, y, z) end
     elseif skill == "resonance" then
         if not energy:Spend(40) then return end
+        player._xingchen_skill_cooldowns[skill] = now + 2
         player.components.health:DoDelta(50, false, "xingchen_resonance")
         player.components.sanity:DoDelta(40)
         energy:DoDelta(10)
-    end
-end)
-
-local function OnAttackOther(inst, data)
-    if data ~= nil and data.target ~= nil and data.target:IsValid() then
-        inst.components.xingchen_energy:DoDelta(2)
-    end
-end
-
-AddPlayerPostInit(function(inst)
-    if inst.prefab == "xingchen" and TheWorld.ismastersim then
-        inst:ListenForEvent("onattackother", OnAttackOther)
     end
 end)
 
@@ -69,7 +64,7 @@ local function CastFromClient(skill)
     end
 end
 
-if TheInput ~= nil then
+if TheInput ~= nil and TheNet ~= nil and not TheNet:IsDedicated() then
     TheInput:AddKeyDownHandler(KEY_Z, function() CastFromClient("guard") end)
     TheInput:AddKeyDownHandler(KEY_X, function() CastFromClient("starfall") end)
     TheInput:AddKeyDownHandler(KEY_C, function() CastFromClient("resonance") end)
