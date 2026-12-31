@@ -1,0 +1,11 @@
+<Atlas>
+    <Texture filename="xingchen_outfits.tex" />
+    <Elements>
+        <Element name="ice_blue_dream.tex" u1="0.000732421875" v1="0.50732421875" u2="0.174072265625" v2="0.99853515625" />
+        <Element name="ocean_swimsuit.tex" u1="0.176513671875" v1="0.50732421875" u2="0.349853515625" v2="0.99853515625" />
+        <Element name="pink_sakura_princess.tex" u1="0.352294921875" v1="0.50732421875" u2="0.525634765625" v2="0.99853515625" />
+        <Element name="star_maiden.tex" u1="0.528076171875" v1="0.50732421875" u2="0.701416015625" v2="0.99853515625" />
+        <Element name="star_nun.tex" u1="0.703857421875" v1="0.50732421875" u2="0.877197265625" v2="0.99853515625" />
+        <Element name="starry_divine_armor.tex" u1="0.000732421875" v1="0.01123046875" u2="0.174072265625" v2="0.50244140625" />
+    </Elements>
+</Atlas>
