@@ -8,10 +8,10 @@
 <path fill="#f1d58a" d="M96 205 L128 226 160 205 151 240 105 240Z"/>
 <path fill="#f3d9c4" d="M81 68 Q82 26 128 25 Q174 26 175 68 L167 128 Q128 159 89 128Z"/>
 <path fill="#171522" d="M77 80 Q68 24 128 21 Q192 21 181 96 L164 73 149 55 128 73 104 56Z"/>
-<path fill="#8d75bd" d="M103 100 Q116 89 126 100 M137 100 Q150 89 161 100" fill="none"/>
+<path fill="none" stroke="#8d75bd" d="M103 100 Q116 89 126 100 M137 100 Q150 89 161 100"/>
 <path fill="#201a32" d="M108 108 Q117 100 124 108 M140 108 Q149 100 156 108"/>
 <path fill="#a77ad8" d="M115 109h5 M147 109h5" stroke="none"/>
-<path fill="#9b6fc8" d="M118 126 Q128 133 138 126" fill="none" stroke-width="3"/>
+<path fill="none" stroke="#9b6fc8" d="M118 126 Q128 133 138 126" stroke-width="3"/>
 <path fill="#f0d48a" d="M164 45 Q187 25 193 47 Q183 65 164 64Z"/>
 <path fill="#fff0b3" stroke="none" d="M177 40l5-12 5 12 12 5-12 5-5 12-5-12-12-5Z"/>
 
