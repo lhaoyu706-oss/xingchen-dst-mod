@@ -1,3 +1,4 @@
+# Temporary extraction workflow
 name: Extract DST mod archive
 on:
   push:
