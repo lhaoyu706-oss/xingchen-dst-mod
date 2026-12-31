@@ -85,7 +85,7 @@ jobs:
           mkdir -p dist
           paths=(modinfo.lua modmain.lua scripts exported docs README.md)
           if [ -d images ]; then paths+=(images); fi
-          for optional in anim images; do
+          for optional in anim; do
             if [ -d "$optional" ]; then paths+=("$optional"); fi
           done
           zip -r dist/xingchen-dst-mod.zip "${paths[@]}"
