@@ -1,4 +1,6 @@
 name: Validate, compile Klei animation, and package
+permissions:
+  contents: write
 on:
   workflow_dispatch:
   push:
@@ -93,6 +95,18 @@ jobs:
             exit 1
           fi
           echo "Verified Klei animation binary, build binary, and atlas texture."
+      - name: Publish generated outfit previews to repository
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exported/xingchen/outfits/*.png images/outfits/xingchen_outfits.png images/outfits/xingchen_outfits.xml images/outfits/xingchen_outfits.tex
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish generated six-outfit previews and Klei textures"
+            git push
+          else
+            echo "Generated outfit assets are already up to date."
+          fi
       - name: Package mod
         shell: bash
         run: |
