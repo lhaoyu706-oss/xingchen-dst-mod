@@ -26,13 +26,9 @@ jobs:
         run: |
           luac5.1 -p modinfo.lua
           luac5.1 -p modmain.lua
-          luac5.1 -p scripts/components/xingchen_energy.lua
-          luac5.1 -p scripts/components/xingchen_skill_cooldowns.lua
-          luac5.1 -p scripts/prefabs/xingchen.lua
-          luac5.1 -p scripts/prefabs/xingchen_star_staff.lua
-          luac5.1 -p scripts/prefabs/xingchen_celestial_robe.lua
-          luac5.1 -p scripts/prefabs/xingchen_starlight_armor.lua
-          luac5.1 -p scripts/prefabs/xingchen_outfits.lua
+          while IFS= read -r -d '' source; do
+            luac5.1 -p "$source"
+          done < <(find scripts -type f -name '*.lua' -print0)
       - name: Audit six-outfit SVG primitive structure
         run: |
           python3 scripts/audit_outfit_svg_layers.py
@@ -153,17 +149,29 @@ jobs:
           else
             echo "Generated outfit assets are already up to date."
           fi
-      - name: Package mod
+      - name: Validate installable runtime package
+        run: |
+          python3 scripts/validate_runtime_package.py
+          test -s anim/xingchen.zip
+          test -s images/avatars/avatar_xingchen.tex
+          test -s images/map_icons/xingchen.tex
+          test -s images/outfits/xingchen_outfits.tex
+      - name: Package installable mod folder
         shell: bash
         run: |
           find scripts -type d -name __pycache__ -prune -exec rm -rf {} +
-          mkdir -p dist
-          paths=(modinfo.lua modmain.lua scripts exported docs README.md)
-          if [ -d images ]; then paths+=(images); fi
-          for optional in anim; do
-            if [ -d "$optional" ]; then paths+=("$optional"); fi
-          done
-          zip -r dist/xingchen-dst-mod.zip "${paths[@]}"
+          mkdir -p dist/mod/scripts
+          cp modinfo.lua modmain.lua README.md dist/mod/
+          cp -a scripts/components scripts/prefabs dist/mod/scripts/
+          cp -a images anim dist/mod/
+          (
+            cd dist/mod
+            zip -r ../xingchen-dst-mod.zip .
+          )
+          unzip -t dist/xingchen-dst-mod.zip
+          unzip -Z1 dist/xingchen-dst-mod.zip | grep -Fxq "modinfo.lua"
+          unzip -Z1 dist/xingchen-dst-mod.zip | grep -Fxq "modmain.lua"
+          unzip -Z1 dist/xingchen-dst-mod.zip | grep -Fxq "anim/xingchen.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: xingchen-dst-mod
