@@ -3,7 +3,7 @@ local assets = {
 }
 
 local function common_postinit(inst)
-    inst.MiniMapEntity:SetIcon("wilson.png")
+    inst.MiniMapEntity:SetIcon("xingchen.png")
     inst:AddTag("xingchen")
 
     -- Networked meter values are readable by client-side UI without replicating
