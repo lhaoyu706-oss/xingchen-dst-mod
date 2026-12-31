@@ -1,6 +1,6 @@
 local MOD_NAME = modname
 
-PrefabFiles = { "xingchen", "xingchen_star_staff", "xingchen_celestial_robe" }
+PrefabFiles = { "xingchen", "xingchen_star_staff", "xingchen_celestial_robe", "xingchen_starlight_armor" }
 
 TUNING.XINGCHEN_HEALTH = 200
 TUNING.XINGCHEN_HUNGER = 150
@@ -202,6 +202,18 @@ AddRecipe2("xingchen_celestial_robe", {
     Ingredient("rope", 2),
     Ingredient("moonrocknugget", 2),
 }, TECH.SCIENCE_TWO)
+
+
+AddRecipe2("xingchen_starlight_armor", {
+    Ingredient("moonrocknugget", 4),
+    Ingredient("nightmarefuel", 3),
+    Ingredient("purplegem", 1),
+    Ingredient("silk", 4),
+}, TECH.MAGIC_TWO, { builder_tag = "xingchen" })
+
+STRINGS.NAMES.XINGCHEN_STARLIGHT_ARMOR = "星穹神铠"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_STARLIGHT_ARMOR = "只有星界守望者才能驾驭其中的星辉。"
+STRINGS.RECIPE_DESC.XINGCHEN_STARLIGHT_ARMOR = "星辰专属护甲，穿戴时缓慢回复星辉。"
 
 STRINGS.NAMES.XINGCHEN_STAR_STAFF = "星辉法杖"
 STRINGS.CHARACTERS.GENERIC.DESCRIBE.XINGCHEN_STAR_STAFF = "杖尖凝聚着星辰的微光。"
