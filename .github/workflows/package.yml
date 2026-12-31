@@ -33,6 +33,14 @@ jobs:
             echo "Rasterized $svg -> $png"
           done < <(find exported -type f -name '*.svg' -print0)
 
+      - name: Build six first-version outfit Klei texture assets
+        shell: bash
+        run: |
+          python3 scripts/build_outfit_textures.py
+          test -s images/outfits/xingchen_outfits.tex
+          test -s images/outfits/xingchen_outfits.xml
+          echo "Built six outfit sprites into a Klei ARGB TEX/XML atlas."
+
       - name: Build character minimap icon atlas
         shell: bash
         run: |
