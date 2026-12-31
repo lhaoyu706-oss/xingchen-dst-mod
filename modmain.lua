@@ -45,6 +45,15 @@ local function RemoveGuard(inst)
     inst._xingchen_guard_task = nil
 end
 
+local function EnsureGuardCleanupListeners(player)
+    if player._xingchen_guard_cleanup_listeners then
+        return
+    end
+    player._xingchen_guard_cleanup_listeners = true
+    player:ListenForEvent("death", RemoveGuard)
+    player:ListenForEvent("respawnfromghost", RemoveGuard)
+end
+
 AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
     if not IsValidPlayer(player) or player.prefab ~= "xingchen" then
         return
@@ -66,6 +75,7 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
     end
 
     if skill == "guard" then
+        EnsureGuardCleanupListeners(player)
         if player.components.health.externalabsorbmodifiers == nil or not energy:Spend(20) then
             return
         end
