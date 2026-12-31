@@ -37,6 +37,10 @@ jobs:
         run: |
           python3 scripts/audit_outfit_svg_layers.py
           test -s exported/xingchen/outfits/source-primitive-inventory.json
+      - name: Build labeled SVG primitive inspection atlas
+        run: |
+          python3 scripts/build_outfit_primitive_atlas.py
+          test -s exported/xingchen/outfits/primitive-atlas.png
       - name: Rasterize SVG animation frames
         shell: bash
         run: |
