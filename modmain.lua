@@ -9,6 +9,15 @@ TUNING.XINGCHEN_STAR_MAX = 100
 TUNING.XINGCHEN_STAR_START = 50
 TUNING.XINGCHEN_STAR_REGEN = GetModConfigData("star_energy_regen") or 1
 
+
+-- Front-end character avatar atlas.
+Assets = Assets or {}
+table.insert(Assets, Asset("ATLAS", "images/avatars/avatar_xingchen.xml"))
+table.insert(Assets, Asset("IMAGE", "images/avatars/avatar_xingchen.tex"))
+if GLOBAL.MOD_AVATAR_LOCATIONS ~= nil then
+    GLOBAL.MOD_AVATAR_LOCATIONS.xingchen = "images/avatars/"
+end
+
 AddModCharacter("xingchen", "FEMALE")
 
 local SKILL_COOLDOWNS = {
