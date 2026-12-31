@@ -61,6 +61,20 @@ jobs:
             done
           done
           echo "Verified $count transparent outfit action-pose PNG exports."
+      - name: Generate six outfit-specific SCML pose projects
+        run: python3 scripts/build_outfit_animation_projects.py
+      - name: Compile six outfit-specific Klei animation archives
+        shell: bash
+        run: |
+          for project in exported/xingchen/outfits/builds/*.scml; do
+            python3 scripts/scml_build_tool.py --backend native build "$project" --output-dir "$GITHUB_WORKSPACE" --textureformat argb
+          done
+          for outfit in starry_divine_armor pink_sakura_princess ice_blue_dream star_maiden star_nun ocean_swimsuit; do
+            test -s "anim/$outfit.zip"
+            unzip -Z1 "anim/$outfit.zip" | grep -Fxq "anim.bin"
+            unzip -Z1 "anim/$outfit.zip" | grep -Fxq "build.bin"
+          done
+          echo "Verified six standalone outfit pose animation archives."
       - name: Build character minimap icon atlas
         shell: bash
         run: |
