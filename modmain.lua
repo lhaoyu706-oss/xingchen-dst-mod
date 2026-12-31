@@ -99,7 +99,11 @@ AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
                 and target.components.combat ~= nil
                 and target.components.health ~= nil
                 and not target.components.health:IsDead()
-                and target.components.combat:CanBeAttacked() then
+                -- Respect the attacker's ally rules and the target's attacker-aware
+                -- permission check, not just the target's generic attackable state.
+                and player.components.combat ~= nil
+                and not player.components.combat:IsAlly(target)
+                and target.components.combat:CanBeAttacked(player) then
                 target.components.combat:GetAttacked(player, 45)
             end
         end
