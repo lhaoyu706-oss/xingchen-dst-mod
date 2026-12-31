@@ -42,12 +42,14 @@ jobs:
         run: |
           while IFS= read -r -d '' project; do
             echo "Compiling $project"
-            docker run --rm \
+            docker run --rm --user 0:0 \
               -v "$GITHUB_WORKSPACE:/workspace" \
               --entrypoint /opt/klei-tools/mod_tools/scml \
               dstmodders/klei-tools:latest \
               "/workspace/$project" "/workspace"
           done < <(find exported -type f -name '*.scml' -print0)
+          mkdir -p anim
+          find exported -type f -name '*.zip' -exec mv -f {} anim/ \;
       - name: Verify compiled animation archives
         if: steps.scml.outputs.found == 'true'
         shell: bash
