@@ -31,6 +31,13 @@ jobs:
             convert "$svg" "$png"
             echo "Rasterized $svg -> $png"
           done < <(find exported -type f -name '*.svg' -print0)
+
+      - name: Build character avatar atlas
+        shell: bash
+        run: |
+          mkdir -p .tmp/xingchen_avatar
+          cp exported/xingchen/portrait.png .tmp/xingchen_avatar/avatar_xingchen.png
+          python3 scripts/tex_atlas_tool.py pack .tmp/xingchen_avatar avatar_xingchen --output images/avatars --single-mip --format argb --pure-python
       - name: Detect SCML source projects
         id: scml
         shell: bash
@@ -77,6 +84,7 @@ jobs:
           find scripts -type d -name __pycache__ -prune -exec rm -rf {} +
           mkdir -p dist
           paths=(modinfo.lua modmain.lua scripts exported docs README.md)
+          if [ -d images ]; then paths+=(images); fi
           for optional in anim images; do
             if [ -d "$optional" ]; then paths+=("$optional"); fi
           done
