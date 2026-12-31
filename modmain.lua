@@ -105,6 +105,37 @@ if TheInput ~= nil and TheNet ~= nil and not TheNet:IsDedicated() then
     TheInput:AddKeyDownHandler(KEY_C, function() CastFromClient("resonance") end)
 end
 
+
+-- Character-only Starglow readout. Values are replicated net floats so this
+-- display works for remote clients as well as the host.
+AddClassPostConstruct("widgets/statusdisplays", function(self)
+    if self.owner == nil or self.owner.prefab ~= "xingchen" then
+        return
+    end
+
+    local function UpdateXingchenEnergy()
+        local current_net = self.owner._xingchen_energy_net
+        local max_net = self.owner._xingchen_energy_max_net
+        if current_net ~= nil and max_net ~= nil then
+            local current = math.floor(current_net:value() + 0.5)
+            local maximum = math.floor(max_net:value() + 0.5)
+            self.xingchen_energy_text:SetString("星辉 " .. current .. "/" .. maximum)
+        end
+    end
+
+    self.xingchen_energy_text = self:AddChild(Text(NUMBERFONT, 24))
+    self.xingchen_energy_text:SetPosition(-105, -72, 0)
+    self.xingchen_energy_text:SetColour(0.72, 0.58, 1, 1)
+    self.xingchen_energy_text:SetHAlign(ANCHOR_MIDDLE)
+    UpdateXingchenEnergy()
+
+    self.inst:ListenForEvent(
+        "xingchen_energy_dirty",
+        UpdateXingchenEnergy,
+        self.owner
+    )
+end)
+
 STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
 STRINGS.CHARACTER_NAMES.xingchen = "星辰"
 STRINGS.CHARACTER_DESCRIPTIONS.xingchen = "*以星辉守护同伴\n*掌控星陨之力\n*月光下恢复更快"
