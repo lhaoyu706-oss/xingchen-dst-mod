@@ -70,6 +70,13 @@ jobs:
             exit 1
           fi
           echo "Verified compiled player body symbol."
+          for animation in idle walk run attack hit death; do
+            if ! grep -Eq "<Anim name=\"$animation\"" /tmp/xingchen-anim-check/animation.xml; then
+              echo "::error::Compiled animation '$animation' is missing."
+              exit 1
+            fi
+          done
+          echo "Verified required core animation clips: idle walk run attack hit death."
       - name: Package mod
         shell: bash
         run: |
