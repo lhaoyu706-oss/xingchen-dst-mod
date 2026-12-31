@@ -14,6 +14,9 @@ TUNING.XINGCHEN_STAR_REGEN = GetModConfigData("star_energy_regen") or 1
 Assets = Assets or {}
 table.insert(Assets, Asset("ATLAS", "images/avatars/avatar_xingchen.xml"))
 table.insert(Assets, Asset("IMAGE", "images/avatars/avatar_xingchen.tex"))
+table.insert(Assets, Asset("ATLAS", "images/map_icons/xingchen.xml"))
+table.insert(Assets, Asset("IMAGE", "images/map_icons/xingchen.tex"))
+AddMinimapAtlas("images/map_icons/xingchen.xml")
 if GLOBAL.MOD_AVATAR_LOCATIONS ~= nil then
     GLOBAL.MOD_AVATAR_LOCATIONS.xingchen = "images/avatars/"
 end
