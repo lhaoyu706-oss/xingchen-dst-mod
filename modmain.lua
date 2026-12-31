@@ -120,14 +120,14 @@ end
 
 -- Character-only Starglow readout. Values are replicated net floats so this
 -- display works for remote clients as well as the host.
-AddClassPostConstruct("widgets/statusdisplays", function(self)
-    if self.owner == nil or self.owner.prefab ~= "xingchen" then
+AddClassPostConstruct("widgets/statusdisplays", function(self, owner)
+    if owner == nil or owner.prefab ~= "xingchen" then
         return
     end
 
     local function UpdateXingchenEnergy()
-        local current_net = self.owner._xingchen_energy_net
-        local max_net = self.owner._xingchen_energy_max_net
+        local current_net = owner._xingchen_energy_net
+        local max_net = owner._xingchen_energy_max_net
         if current_net ~= nil and max_net ~= nil then
             local current = math.floor(current_net:value() + 0.5)
             local maximum = math.floor(max_net:value() + 0.5)
@@ -144,7 +144,7 @@ AddClassPostConstruct("widgets/statusdisplays", function(self)
     self.inst:ListenForEvent(
         "xingchen_energy_dirty",
         UpdateXingchenEnergy,
-        self.owner
+        owner
     )
 end)
 
