@@ -1,0 +1,81 @@
+local MOD_NAME = "xingchen-dst-mod"
+
+PrefabFiles = { "xingchen" }
+
+TUNING.XINGCHEN_HEALTH = 200
+TUNING.XINGCHEN_HUNGER = 150
+TUNING.XINGCHEN_SANITY = 200
+TUNING.XINGCHEN_STAR_MAX = 100
+TUNING.XINGCHEN_STAR_START = 50
+TUNING.XINGCHEN_STAR_REGEN = GetModConfigData("star_energy_regen") or 1
+
+AddModCharacter("xingchen", "女")
+
+local function IsValidPlayer(player)
+    return player ~= nil and player:IsValid() and player.components ~= nil
+        and player.components.health ~= nil and not player.components.health:IsDead()
+end
+
+AddModRPCHandler(MOD_NAME, "cast_skill", function(player, skill)
+    if not IsValidPlayer(player) or player.prefab ~= "xingchen" then return end
+    local energy = player.components.xingchen_energy
+    if energy == nil then return end
+
+    if skill == "guard" then
+        if not energy:Spend(20) then return end
+        if player._xingchen_guard_task ~= nil then player._xingchen_guard_task:Cancel() end
+        player.components.health.externalabsorbmodifiers:SetModifier(player, 0.35, "xingchen_guard")
+        player._xingchen_guard_task = player:DoTaskInTime(8, function(inst)
+            if inst:IsValid() and inst.components.health ~= nil then
+                inst.components.health.externalabsorbmodifiers:RemoveModifier(inst, "xingchen_guard")
+            end
+            inst._xingchen_guard_task = nil
+        end)
+    elseif skill == "starfall" then
+        if not energy:Spend(30) then return end
+        local x, y, z = player.Transform:GetWorldPosition()
+        local targets = TheSim:FindEntities(x, y, z, 6, {"_combat"}, {"player", "companion", "wall", "INLIMBO"})
+        for _, target in ipairs(targets) do
+            if target:IsValid() and target ~= player and target.components.combat ~= nil
+                and target.components.health ~= nil and not target.components.health:IsDead() then
+                target.components.combat:GetAttacked(player, 45)
+            end
+        end
+        local fx = SpawnPrefab("lightning")
+        if fx ~= nil then fx.Transform:SetPosition(x, y, z) end
+    elseif skill == "resonance" then
+        if not energy:Spend(40) then return end
+        player.components.health:DoDelta(50, false, "xingchen_resonance")
+        player.components.sanity:DoDelta(40)
+        energy:DoDelta(10)
+    end
+end)
+
+local function OnAttackOther(inst, data)
+    if data ~= nil and data.target ~= nil and data.target:IsValid() then
+        inst.components.xingchen_energy:DoDelta(2)
+    end
+end
+
+AddPlayerPostInit(function(inst)
+    if inst.prefab == "xingchen" and TheWorld.ismastersim then
+        inst:ListenForEvent("onattackother", OnAttackOther)
+    end
+end)
+
+local function CastFromClient(skill)
+    if ThePlayer ~= nil and ThePlayer:IsValid() and ThePlayer.prefab == "xingchen" then
+        SendModRPCToServer(MOD_RPC[MOD_NAME].cast_skill, skill)
+    end
+end
+
+TheInput:AddKeyDownHandler(KEY_Z, function() CastFromClient("guard") end)
+TheInput:AddKeyDownHandler(KEY_X, function() CastFromClient("starfall") end)
+TheInput:AddKeyDownHandler(KEY_C, function() CastFromClient("resonance") end)
+
+STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
+STRINGS.CHARACTER_NAMES.xingchen = "星辰"
+STRINGS.CHARACTER_DESCRIPTIONS.xingchen = "*以星辉守护同伴\n*掌控星陨之力\n*月光下恢复更快"
+STRINGS.CHARACTER_QUOTES.xingchen = "\"群星皆有回应。\""
+STRINGS.CHARACTER_SURVIVABILITY.xingchen = "神秘"
+STRINGS.CHARACTER_ABOUTME.xingchen = "来自星界的守望者。"
