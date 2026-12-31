@@ -1,20 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-<defs>
- <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#ffe0d2"/><stop offset="1" stop-color="#c98583"/></linearGradient>
- <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#a56bd0"/><stop offset="1" stop-color="#4c2d83"/></linearGradient>
- <filter id="shine"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<!-- star_maiden: standalone 256px concept texture; opaque coverage maintained. -->
-<g id="outfit_04">
- <path d="M83 65 Q54 82 57 132 L72 169 L89 130 L93 91 M173 65 Q202 82 199 132 L184 169 L167 130 L163 91" fill="url(#hair)" stroke="#d0a7f0" stroke-width="4"/>
- <path d="M94 42 Q128 16 162 42 L158 90 Q128 112 98 90Z" fill="url(#skin)" stroke="#f7c9c7" stroke-width="3"/>
- <path d="M93 55 Q91 13 128 12 Q165 13 163 55 Q140 36 128 39 Q110 37 93 55" fill="url(#hair)"/>
- <path d="M111 64 q7 -7 14 0 M141 64 q7 -7 14 0" fill="none" stroke="#7652cb" stroke-width="4"/>
- <path d="M78 91 Q48 101 45 137 Q44 169 77 173 Q101 177 128 157 Q155 177 179 173 Q212 169 211 137 Q208 101 178 91 Q151 80 128 98 Q105 80 78 91Z" fill="#2b253b" stroke="#eee3f2" stroke-width="5"/>
- <path d="M70 166 Q128 179 186 166 L180 188 Q128 197 76 188Z" fill="#f2eaf3" stroke="#bda8c9" stroke-width="4"/>
- <path d="M77 188 Q128 198 179 188 L169 211 Q128 221 87 211Z" fill="#272238" stroke="#eee3f2" stroke-width="4"/>
- <path d="M108 101 L128 123 L148 101" fill="none" stroke="#fff" stroke-width="6"/>
- <path d="M92 211 L103 248 M164 211 L153 248" stroke="#292238" stroke-width="13"/>
- <path d="M92 39 Q128 17 164 39 L156 49 L100 49Z" fill="#fff" stroke="#cbbbd6" stroke-width="3"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="252" viewBox="0 0 178 252">
+<!-- 星辰女仆装｜恢复第一版：女仆围裙与行礼造型。此稿恢复第一版服装主题与标志性配件，不采用后续极简短款剪裁。 -->
+<g transform="translate(89 139)"><path d="M-12 -73 Q-35 -92 -27 -115 Q-3 -132 20 -111 Q30 -90 12 -72" fill="#27223b" stroke="#a78bfa" stroke-width="3"/><circle cy="-91" r="22" fill="#f0d4c8" stroke="#a78bfa" stroke-width="2"/><path d="M-22 -96 Q-18 -125 7 -119 Q27 -113 20 -91 Q8 -105 -5 -104 Q-15 -99 -22 -96" fill="#7650a4"/><circle cx="-7" cy="-91" r="2.5" fill="#5141a8"/><circle cx="7" cy="-91" r="2.5" fill="#5141a8"/><path d="M-23 -66 Q0 -77 23 -66 L29 -12 Q0 -2 -29 -12Z" fill="#27223b" stroke="#a78bfa" stroke-width="3"/><path d="M-24 -57 Q-32 -47 -29 -34 Q-25 -23 -12 -24 Q-3 -25 0 -37 Q3 -25 12 -24 Q25 -23 29 -34 Q32 -47 24 -57 Q0 -70 -24 -57Z" fill="#fffaff" stroke="#a78bfa" stroke-width="2"/><path d="M-13 -23 L0 -13 L13 -23" fill="none" stroke="#a78bfa" stroke-width="2"/><path d="M-29 -12 Q0 -2 29 -12" fill="none" stroke="#fffaff" stroke-width="3"/><path d="M-25 0 Q0 10 25 0 L38 42 Q0 53 -38 42Z" fill="#a78bfa" stroke="#fffaff" stroke-width="2"/><path d="M-20 40 L-17 83 L-6 83 L-4 42 M20 40 L17 83 L6 83 L4 42" stroke="#fffaff" stroke-width="9" stroke-linecap="round"/><path d="M-26 -56 L-44 -24 M26 -56 L44 -24" stroke="#f0d4c8" stroke-width="9" stroke-linecap="round"/><path d="M-8 -115 L0 -130 L8 -115" fill="#a78bfa" stroke="#fffaff" stroke-width="2"/><path d="M-32 34 Q-48 45 -52 60 M32 34 Q48 45 52 60" fill="none" stroke="#fffaff" stroke-width="3" opacity=".9"/></g>
 </svg>
