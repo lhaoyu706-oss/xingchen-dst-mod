@@ -22,6 +22,7 @@ jobs:
           luac5.1 -p modinfo.lua
           luac5.1 -p modmain.lua
           luac5.1 -p scripts/components/xingchen_energy.lua
+          luac5.1 -p scripts/components/xingchen_skill_cooldowns.lua
           luac5.1 -p scripts/prefabs/xingchen.lua
       - name: Rasterize SVG animation frames
         shell: bash
