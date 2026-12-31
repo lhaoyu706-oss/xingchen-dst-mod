@@ -1,0 +1,1 @@
+# Xingchen animation source\n\nThis is an initial editable SCML source with four generated idle-pose frames. It is a technical animation prototype, not a final quality-checked character set. The build workflow rasterizes SVG frames to PNG before invoking the Klei-compatible SCML compiler.\n
