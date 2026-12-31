@@ -14,23 +14,20 @@ modmain = (ROOT / "modmain.lua").read_text(encoding="utf-8")
 prefab_source = (ROOT / "scripts/prefabs/xingchen.lua").read_text(encoding="utf-8")
 modinfo = (ROOT / "modinfo.lua").read_text(encoding="utf-8")
 
-# Every prefab listed by modmain must have a corresponding Lua prefab file.
-match = re.search(r"PrefabFiles\\s*=\\s*\\{([^}]+)\\}", modmain, re.S)
+match = re.search(r"PrefabFiles\s*=\s*\{([^}]+)\}", modmain, re.S)
 require(match is not None, "PrefabFiles table missing from modmain.lua")
 prefabs = re.findall(r'"([a-zA-Z0-9_]+)"', match.group(1))
 for name in prefabs:
     require((ROOT / "scripts" / "prefabs" / f"{name}.lua").is_file(),
             f"PrefabFiles references missing scripts/prefabs/{name}.lua")
 
-# Custom components must be present in the component directory.
 lua_sources = [ROOT / "modmain.lua", *ROOT.glob("scripts/**/*.lua")]
 for source in lua_sources:
     data = source.read_text(encoding="utf-8")
-    for component in re.findall(r'AddComponent\\(["\'](xingchen_[a-zA-Z0-9_]+)["\']\\)', data):
+    for component in re.findall(r'AddComponent\(["\'](xingchen_[a-zA-Z0-9_]+)["\']\)', data):
         require((ROOT / "scripts/components" / f"{component}.lua").is_file(),
                 f"Missing custom component {component}")
 
-# Required character build and UI assets must exist in the package tree.
 require('AddModCharacter("xingchen", "FEMALE")' in modmain,
         "Xingchen character registration missing")
 require('inst.AnimState:SetBuild("wilson")' in prefab_source,
@@ -50,10 +47,9 @@ with zipfile.ZipFile(ROOT / "anim/xingchen.zip") as archive:
     names = set(archive.namelist())
     require("anim.bin" in names and "build.bin" in names,
             "Character Klei animation archive is incomplete")
-    require(any(re.fullmatch(r"atlas-\\d+\\.tex", name) for name in names),
+    require(any(re.fullmatch(r"atlas-\d+\.tex", name) for name in names),
             "Character Klei animation archive has no atlas texture")
 
-# The six outfit items must be declared in both the prefab and recipe tables.
 outfit_source = (ROOT / "scripts/prefabs/xingchen_outfits.lua").read_text(encoding="utf-8")
 for prefab in (
     "xingchen_pink_outfit", "xingchen_blue_outfit", "xingchen_maid_outfit",
