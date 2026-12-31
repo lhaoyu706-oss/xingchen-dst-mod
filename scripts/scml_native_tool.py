@@ -625,7 +625,7 @@ def _build_xml(
                         source.width / 2.0 - key.pose.pivot_x * source.width,
                         -(source.height / 2.0 - key.pose.pivot_y * source.height),
                     )
-    build_root = ET.Element("Build", {"name": scml_path.name})
+    build_root = ET.Element("Build", {"name": scml_path.stem})
     folders = sorted(root.findall("folder"), key=lambda node: _int_attr(node, "id", 0))
     for folder_node in folders:
         folder_id = _int_attr(folder_node, "id", 0)
