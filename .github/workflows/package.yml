@@ -30,20 +30,25 @@ jobs:
           fi
       - name: Compile SCML with Klei-compatible compiler
         if: steps.scml.outputs.found == 'true'
+        shell: bash
         run: |
-          while IFS= read -r project; do
+          while IFS= read -r -d '' project; do
             echo "Compiling $project"
             docker run --rm \
               -v "$GITHUB_WORKSPACE:/workspace" \
               --entrypoint /opt/klei-tools/mod_tools/scml \
               dstmodders/klei-tools:latest \
               "/workspace/$project" "/workspace"
-          done < <(find exported -type f -name '*.scml' -print)
-      - name: Package mod source and compiled assets
+          done < <(find exported -type f -name '*.scml' -print0)
+      - name: Package mod
+        shell: bash
         run: |
           mkdir -p dist
-          zip -r dist/xingchen-dst-mod.zip modinfo.lua modmain.lua scripts images anim exported docs README.md || \
-            zip -r dist/xingchen-dst-mod.zip modinfo.lua modmain.lua scripts exported docs README.md
+          paths=(modinfo.lua modmain.lua scripts exported docs README.md)
+          for optional in anim images; do
+            if [ -d "$optional" ]; then paths+=("$optional"); fi
+          done
+          zip -r dist/xingchen-dst-mod.zip "${paths[@]}"
       - uses: actions/upload-artifact@v4
         with:
           name: xingchen-dst-mod
