@@ -5,6 +5,12 @@
   <file id="1" name="frame_1.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
   <file id="2" name="frame_2.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
   <file id="3" name="frame_3.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="4" name="walk_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="5" name="walk_1.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="6" name="run_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="7" name="attack_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="8" name="hit_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
+  <file id="9" name="death_0.png" width="256" height="256" pivot_x="0.5" pivot_y="0.05"/>
  </folder>
  <entity id="0" name="xingchen">
   <animation id="0" name="idle" length="800" interval="100" looping="true">
@@ -16,9 +22,73 @@
    </mainline>
    <timeline id="0" name="body" object_type="sprite">
     <key id="0" time="0"><object folder="0" file="0" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
-    <key id="1" time="200"><object folder="0" file="1" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+    <key id="1" time="200"><object folder="0" file="1" x="0" y="2" angle="0" scale_x="1" scale_y="1"/></key>
     <key id="2" time="400"><object folder="0" file="2" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
-    <key id="3" time="600"><object folder="0" file="3" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+    <key id="3" time="600"><object folder="0" file="3" x="0" y="-2" angle="0" scale_x="1" scale_y="1"/></key>
+   </timeline>
+  </animation>
+  <animation id="1" name="walk" length="600" interval="100" looping="true">
+   <mainline>
+    <key id="0" time="0"><object_ref id="0" timeline="0" key="0" z_index="0"/></key>
+    <key id="1" time="150"><object_ref id="0" timeline="0" key="1" z_index="0"/></key>
+    <key id="2" time="300"><object_ref id="0" timeline="0" key="2" z_index="0"/></key>
+    <key id="3" time="450"><object_ref id="0" timeline="0" key="3" z_index="0"/></key>
+   </mainline>
+   <timeline id="0" name="body" object_type="sprite">
+    <key id="0" time="0"><object folder="0" file="4" x="-3" y="0" angle="-3" scale_x="1" scale_y="1"/></key>
+    <key id="1" time="150"><object folder="0" file="5" x="3" y="0" angle="3" scale_x="1" scale_y="1"/></key>
+    <key id="2" time="300"><object folder="0" file="4" x="-3" y="0" angle="3" scale_x="1" scale_y="1"/></key>
+    <key id="3" time="450"><object folder="0" file="5" x="3" y="0" angle="-3" scale_x="1" scale_y="1"/></key>
+   </timeline>
+  </animation>
+  <animation id="2" name="run" length="400" interval="100" looping="true">
+   <mainline>
+    <key id="0" time="0"><object_ref id="0" timeline="0" key="0" z_index="0"/></key>
+    <key id="1" time="100"><object_ref id="0" timeline="0" key="1" z_index="0"/></key>
+    <key id="2" time="200"><object_ref id="0" timeline="0" key="2" z_index="0"/></key>
+    <key id="3" time="300"><object_ref id="0" timeline="0" key="3" z_index="0"/></key>
+   </mainline>
+   <timeline id="0" name="body" object_type="sprite">
+    <key id="0" time="0"><object folder="0" file="6" x="-5" y="3" angle="-8" scale_x="0.96" scale_y="1"/></key>
+    <key id="1" time="100"><object folder="0" file="6" x="5" y="-3" angle="8" scale_x="1.04" scale_y="1"/></key>
+    <key id="2" time="200"><object folder="0" file="6" x="-5" y="3" angle="-8" scale_x="0.96" scale_y="1"/></key>
+    <key id="3" time="300"><object folder="0" file="6" x="5" y="-3" angle="8" scale_x="1.04" scale_y="1"/></key>
+   </timeline>
+  </animation>
+  <animation id="3" name="attack" length="500" interval="100" looping="false">
+   <mainline>
+    <key id="0" time="0"><object_ref id="0" timeline="0" key="0" z_index="0"/></key>
+    <key id="1" time="167"><object_ref id="0" timeline="0" key="1" z_index="0"/></key>
+    <key id="2" time="333"><object_ref id="0" timeline="0" key="2" z_index="0"/></key>
+   </mainline>
+   <timeline id="0" name="body" object_type="sprite">
+    <key id="0" time="0"><object folder="0" file="7" x="0" y="0" angle="-12" scale_x="0.96" scale_y="1"/></key>
+    <key id="1" time="167"><object folder="0" file="7" x="0" y="0" angle="15" scale_x="1.05" scale_y="1"/></key>
+    <key id="2" time="333"><object folder="0" file="7" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+   </timeline>
+  </animation>
+  <animation id="4" name="hit" length="350" interval="100" looping="false">
+   <mainline>
+    <key id="0" time="0"><object_ref id="0" timeline="0" key="0" z_index="0"/></key>
+    <key id="1" time="175"><object_ref id="0" timeline="0" key="1" z_index="0"/></key>
+   </mainline>
+   <timeline id="0" name="body" object_type="sprite">
+    <key id="0" time="0"><object folder="0" file="8" x="-7" y="0" angle="-8" scale_x="0.96" scale_y="1"/></key>
+    <key id="1" time="175"><object folder="0" file="8" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+   </timeline>
+  </animation>
+  <animation id="5" name="death" length="1000" interval="100" looping="false">
+   <mainline>
+    <key id="0" time="0"><object_ref id="0" timeline="0" key="0" z_index="0"/></key>
+    <key id="1" time="250"><object_ref id="0" timeline="0" key="1" z_index="0"/></key>
+    <key id="2" time="500"><object_ref id="0" timeline="0" key="2" z_index="0"/></key>
+    <key id="3" time="750"><object_ref id="0" timeline="0" key="3" z_index="0"/></key>
+   </mainline>
+   <timeline id="0" name="body" object_type="sprite">
+    <key id="0" time="0"><object folder="0" file="9" x="0" y="0" angle="0" scale_x="1" scale_y="1"/></key>
+    <key id="1" time="250"><object folder="0" file="9" x="0" y="0" angle="20" scale_x="1" scale_y="0.85"/></key>
+    <key id="2" time="500"><object folder="0" file="9" x="0" y="0" angle="65" scale_x="1" scale_y="0.55"/></key>
+    <key id="3" time="750"><object folder="0" file="9" x="0" y="0" angle="90" scale_x="1" scale_y="0.25"/></key>
    </timeline>
   </animation>
  </entity>
