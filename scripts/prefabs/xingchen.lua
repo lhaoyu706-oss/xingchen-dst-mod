@@ -7,7 +7,10 @@ local assets = {
 
 local function common_postinit(inst)
     -- Keep the complete Wilson player stategraph animation bank; apply Xingchen visual symbols as the build.
-    inst.AnimState:SetBuild("xingchen")
+    -- Use the guaranteed base-game Wilson build until the custom SCML symbol map is
+    -- authored against Wilson bank symbols and verified in-game. Loading a build
+    -- with unrelated symbol names can make the player invisible or break equipment.
+    inst.AnimState:SetBuild("wilson")
     inst.MiniMapEntity:SetIcon("xingchen.png")
     inst:AddTag("xingchen")
 
