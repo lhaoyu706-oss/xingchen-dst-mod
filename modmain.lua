@@ -9,7 +9,7 @@ TUNING.XINGCHEN_STAR_MAX = 100
 TUNING.XINGCHEN_STAR_START = 50
 TUNING.XINGCHEN_STAR_REGEN = GetModConfigData("star_energy_regen") or 1
 
-AddModCharacter("xingchen", "女")
+AddModCharacter("xingchen", "FEMALE")
 
 local function IsValidPlayer(player)
     return player ~= nil and player:IsValid() and player.components ~= nil
@@ -69,9 +69,11 @@ local function CastFromClient(skill)
     end
 end
 
-TheInput:AddKeyDownHandler(KEY_Z, function() CastFromClient("guard") end)
-TheInput:AddKeyDownHandler(KEY_X, function() CastFromClient("starfall") end)
-TheInput:AddKeyDownHandler(KEY_C, function() CastFromClient("resonance") end)
+if TheInput ~= nil then
+    TheInput:AddKeyDownHandler(KEY_Z, function() CastFromClient("guard") end)
+    TheInput:AddKeyDownHandler(KEY_X, function() CastFromClient("starfall") end)
+    TheInput:AddKeyDownHandler(KEY_C, function() CastFromClient("resonance") end)
+end
 
 STRINGS.CHARACTER_TITLES.xingchen = "星界守望者"
 STRINGS.CHARACTER_NAMES.xingchen = "星辰"
