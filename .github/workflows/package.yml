@@ -74,6 +74,7 @@ jobs:
       - name: Package mod
         shell: bash
         run: |
+          find scripts -type d -name __pycache__ -prune -exec rm -rf {} +
           mkdir -p dist
           paths=(modinfo.lua modmain.lua scripts exported docs README.md)
           for optional in anim images; do
